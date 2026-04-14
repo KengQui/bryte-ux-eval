@@ -1,0 +1,18 @@
+id,category,activity_id,content,updated_at
+aec50e7d-dc42-4e79-8824-24751bce69bb,Conversation Flow,cc-s4,"include in a new subsection  ""Conversation Recovery""  in recovery and escalation ",2026-03-03 18:37:29.424
+cfe3abc7-a57e-41a6-95ec-560420b1b3f1,Conversation Flow,cc-ad-3," add new Criteria: Confirmation style adapts to action complexity                                                                                    
+  - R105: Short confirmation for simple actions; fuller summary for high-stakes ones                                                            
+  - Goal: Confirmations feel proportionate, never over- or under-explained    
+
+however,given the timeline, do we need to revise the req?",2026-03-03 20:20:27.714
+5085863e-5a3e-4dbd-ae70-251e700f0234,Conversation Flow,cc-s5,"right before submission vs. after full summary , need team decision as only 2 participants answered",2026-03-03 18:49:43.547
+4eac9254-c29f-436d-a8bd-0796e2608570,Conversation Flow,qg-s1,"Rahul has concern.  Decision made by KQ basic grouping like name, address... UX team come up with a list.",2026-03-03 17:52:39.341
+bf500986-4d7a-45c0-ab4a-20fe19a2194d,Conversation Flow,qg-s2,No changes in R105 requirement,2026-03-03 17:58:44.841
+b4092231-75ac-4485-b0ab-72044a0791fd,Conversation Flow,cc-ad-1,"update R105 to Confirms before sensitive write actions (payroll, benefits); non-sensitive updates may skip confirmation (e.g., updating a display name)",2026-03-03 18:55:08.091
+787af9f1-970d-4ad6-8054-99811ad157ac,Conversation Flow,qg-s4,add in a new goal in confirmation pattern: Recap collected inputs before proceeding,2026-03-03 18:21:26.402
+c373a111-88eb-432b-929e-bfc3817486ad,Conversation Flow,qg-ref-1,UX will decide an MVP version,2026-03-03 18:21:55.302
+838f8bed-8aaf-4fa6-97ef-eb8476d9f9f8,Conversation Flow,cc-ad-4,"Covered in ""Acknowledge rejection and offer alternatives",2026-03-03 18:56:20.692
+99ab602c-9c81-4d13-8086-81a708292f81,Conversation Flow,cc-ad-5,No confirmation needed for view-only queries,2026-03-03 18:58:55.80224
+0ba606b4-b2a3-4845-bcd5-35b2ee136911,Conversation Flow,cc-s2,"Confirmation style, ask Conversation team",2026-03-03 18:25:36.956
+0e89954c-b784-4093-98d4-5582c1ed25e2,Conversation Flow,cc-ad-2,add Never silently fail in Error Handling under Recovery & Escalation,2026-03-03 20:09:26.579
+9ceb0a0f-aaed-4a2a-90fe-3587237791fc,Conversation Flow,cc-s3,"include in a new subsection  ""Conversation Recovery""  in recovery and escalation ",2026-03-03 18:37:24.2

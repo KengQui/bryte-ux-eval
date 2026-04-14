@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "nff284d7RXliWV0kW9E4o"
+uri = "file://scorecard-files.tar.gz"
+type = "unspecified"
+title = "Scorecard & Eval Criteria Files"

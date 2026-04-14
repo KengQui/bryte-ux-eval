@@ -1,0 +1,92 @@
+id,topic_id,label,completed,order_index
+2e6ad2ff-0d65-4d74-b081-19a5f55c16a2,data-retention-persistence,"Definitive list of data types Bryte will temporarily store (e.g., active conversation context, unfinished form progress) for Phase 1.",f,0
+58ae2bb1-d3fb-496a-8da4-b79590a28c58,conversation-flow,"Define triggers for explicit resolution confirmation (e.g., before write actions, during multi-step forms).",f,1
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b007,empathy-acknowledgment,Agree on whether Bryte should name detected emotions or just adjust behavior silently.,f,0
+678b7fe5-3f24-4b78-9927-4ba3a80a0532,tone-voice,"Agree on acceptable personality elements (greetings, casual language, expressions).",f,2
+2ff3c950-eed5-40e3-814a-f480beee2616,question-grouping,Team confirms whether Phase 1 will use strict one-at-a-time or allow minimal grouping of closely related fields.,f,0
+94a3730c-1857-4afd-aeb2-827dd79e139a,question-grouping,Agreement on whether Bryte acknowledges each answer before asking the next question.,f,1
+9b00f3b3-11ea-40a6-83f8-339e931a9fa3,data-retention-persistence,"Clear 'never store' list of highly sensitive data elements (e.g., SSN, full bank details, medical records) for Phase 1.",f,1
+64e59b46-a154-46ff-8e8f-0cd8ef407fa6,question-grouping,Agreement on how Bryte communicates that all required information has been collected before taking action.,f,3
+8266f75d-98c0-48a6-9bbd-b054fce2e644,question-grouping,Defined strategy for how Bryte will respond if a user provides answers to multiple questions in a single turn.,f,2
+d5e6f7a8-b9c0-1234-defa-123456789013,confirmation-criteria,Established consistent Phase 1 fallback behavior for 'No' or ambiguous confirmation responses.,f,3
+6f3905d6-58f7-4f56-ab3a-16a2daf54d42,orchestrator,Document how multi-system queries are prioritized and sequenced.,f,2
+abf651ae-9eab-412d-b2d1-c141886ed595,question-grouping,Confirmation that no questions will be grouped together in a single message from Bryte during Phase 1.,f,0
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b002,empathy-cue-detection,Decide whether Phase 1 uses keyword-only detection or includes subtle cue detection.,t,1
+f88448d9-e611-4916-aff3-ca94f45d9d9d,data-retention-persistence,"Agreed on Phase 1 state persistence duration for each stored data type: session-only, 24 hours, or another defined period.",f,2
+d8d2cdbe-ae8d-4c47-ae30-e067c9efb808,data-retention-persistence,"Defined what constitutes a 'session' (tab close, inactivity timeout, logout, etc.).",f,3
+13f46963-bbf0-4b6a-9e55-5f9ee54143cd,data-retention-persistence,Decision on how Bryte handles completed transaction records — confirm pass-through to system of record with non-sensitive confirmation only.,f,4
+b3c4d5e6-f7a8-9012-bcde-f01234567891,confirmation-criteria,"Defined standard confirmation format and interaction pattern for Phase 1 (e.g., Yes/No buttons, text prompt).",f,1
+a1b2c3d4-2222-4bbb-cccc-222222222201,response-verbosity,Defined 'simple' vs. 'complex' query distinction for Phase 1 response length.,f,0
+ae06e734-dd9b-40dd-bb24-c9a6ffba5824,data-retention-persistence,Decided whether Bryte will offer to resume incomplete tasks when users return within the persistence window.,f,5
+b1c2d3e4-f5a6-7890-abcd-300000000002,orchestrator-misroute-recovery,"Agreed on re-route strategy after a misroute (offer choices, best guess, or open-ended).",f,1
+a6437720-e1b9-4711-b815-03d605e37f86,conversation-flow,Establish a strategy for handling user-initiated topic shifts mid-process.,f,3
+367beb80-3b7b-4849-b732-e637b5d5f97b,data-retention-persistence,Basic strategy for how any temporarily stored data will be encrypted at rest.,f,6
+a1b2c3d4-2222-4bbb-cccc-222222222202,response-verbosity,"Listed rules for when proactive, time-sensitive context is permitted in Phase 1.",f,1
+a2b3c4d5-e6f7-8901-abcd-ef0123456780,confirmation-criteria,Confirmed list of all Phase 1 actions requiring explicit user confirmation.,f,0
+6023a6a4-b55b-422f-8b60-7032c3f3b0d8,conversation-flow,Outline how 'context bridges' will be implemented at Goal state.,f,2
+a1b2c3d4-2222-4bbb-cccc-222222222203,response-verbosity,"Identified scenarios where Bryte should not add context, even if related.",f,2
+791850a0-d781-489f-b3f2-43b69c9d94b5,tone-voice,"Define a tone spectrum (e.g., warm-professional to formal-serious) and map topics to appropriate tone levels.",f,0
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b008,empathy-acknowledgment,Define how Bryte's response should differ between frustration and urgency.,f,1
+c4d5e6f7-a8b9-0123-cdef-012345678902,confirmation-criteria,Agreed upon 1–2 reusable phrasing templates for confirmation prompts.,f,2
+0124b02f-ab01-4fdc-ab86-8772bbb269f8,question-grouping,Confirmation of the immediate strategy for prompting the user again for a single piece of information when an invalid or unclear response is received.,f,3
+d5977a31-f1c6-467f-aff5-db6a783fb01c,orchestrator,Agree on fallback behavior when no system matches the user's intent.,f,1
+b1c2d3e4-f5a6-7890-abcd-300000000001,orchestrator-misroute-recovery,"Defined the correction acknowledgment style (apologize, silent redirect, or clarify intent).",f,0
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b001,empathy-cue-detection,"Define emotional signal categories (frustration, urgency, sadness, anger) and their detection heuristics for Phase 1.",t,0
+62ba8030-99c6-46dd-844e-88b55d367eef,orchestrator,"Define confidence thresholds for routing decisions (e.g., >80% = auto-route, 50-80% = confirm, <50% = clarify).",f,0
+91c7e457-159b-4b9c-865b-e33089ce7a7b,tone-voice,Create guidelines for handling sensitive topics with appropriate empathy.,f,1
+3fb0a89f-7200-4514-9c8d-8f4f46db1317,question-grouping,"Agreement on the default, pre-determined sequence for questions within common Phase 1 flows (e.g., PTO, timesheet corrections, onboarding information).",f,1
+a46526a5-209c-4d69-8206-ce3ae2937fb3,performance-reliability,"Set maximum acceptable response time thresholds (e.g., <2s for simple queries, <5s for complex lookups).",f,0
+884658e4-188e-4f17-a484-481d04fdc7e0,performance-reliability,Define the 'thinking' indicator trigger time and messaging.,f,1
+37de6004-a736-43cf-8d3b-e3888a8951da,performance-reliability,"Establish uptime targets (e.g., 99.5%) and maintenance communication protocols.",f,2
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b009,empathy-escalation,"Define quantitative escalation triggers (message count, time spent, repeat sessions) for Phase 1.",f,0
+c2d3e4f5-a6b7-8901-bcde-400000000001,orchestrator-logging,Defined the list of logging events required for Phase 1.,f,0
+b1c2d3e4-f5a6-7890-abcd-300000000004,orchestrator-misroute-recovery,Documented how misroute events feed back into orchestrator improvement.,f,3
+b1c2d3e4-f5a6-7890-abcd-300000000011,orchestrator-session-boundaries,"Defined the default resumption behavior when a user returns after idle time (proactive resume, fresh start, or subtle reminder).",f,0
+c2d3e4f5-a6b7-8901-bcde-400000000002,orchestrator-logging,"Agreed on the level of detail for each log event (e.g., top-N candidates, confidence scores).",f,1
+b1c2d3e4-f5a6-7890-abcd-300000000012,orchestrator-session-boundaries,Agreed on whether timeout behavior differs by task type (form vs. Q&A).,f,1
+c2d3e4f5-a6b7-8901-bcde-400000000003,orchestrator-logging,Identified how logging data will feed back into orchestrator improvements.,f,2
+c2d3e4f5-a6b7-8901-bcde-400000000004,orchestrator-logging,Reviewed privacy implications and decided what user data (if any) can be included in logs.,f,3
+b1c2d3e4-f5a6-7890-abcd-300000000013,orchestrator-session-boundaries,"Defined how Bryte communicates session expiration (transparent, silent, or contextual).",f,2
+c2d3e4f5-a6b7-8901-bcde-400000000005,orchestrator-logging,"Mapped each type of logged data to a specific improvement action (misroute detection, accuracy measurement, threshold tuning, or model training).",f,4
+b1c2d3e4-f5a6-7890-abcd-300000000014,orchestrator-session-boundaries,Documented the relationship between session boundary UX and data retention policies.,f,3
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b011,empathy-escalation,Agree on escalation phrasing: soft suggestion vs. strong recommendation vs. automatic action.,f,2
+b1c2d3e4-f5a6-7890-abcd-300000000021,orchestrator-agent-identity,Decided whether Bryte uses a unified persona or domain-adapted tone.,f,0
+b1c2d3e4-f5a6-7890-abcd-300000000022,orchestrator-agent-identity,Defined the policy on revealing vs. hiding agent switches from users.,f,1
+c2d3e4f5-a6b7-8901-bcde-400000000006,orchestrator-logging,"Agreed on a review cadence for orchestrator logs (e.g., weekly accuracy reviews, monthly model retraining).",f,5
+d3e4f5a6-b7c8-9012-cdef-500000000001,orchestrator-mid-conversation-switching,"Decided when Bryte should reference the previous topic during transitions (never repeat, context-dependent, or always bridge).",f,3
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b012,empathy-escalation,Decide how Bryte handles explicit 'let me talk to a person' requests — immediate or with one more try.,f,3
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b005,empathy-escalation,Define what context Bryte passes to the human agent during handoff.,f,4
+b1c2d3e4-f5a6-7890-abcd-300000000023,orchestrator-agent-identity,Agreed on how capability differences are communicated without exposing multi-agent architecture.,f,2
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b013,empathy-sensitive-topics,Define the list of 'sensitive' HR topics that require empathetic language by default.,f,0
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b004,empathy-sensitive-topics,Identify which agents handle sensitive topics and need empathetic language by default.,f,1
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b014,empathy-sensitive-topics,Decide whether Bryte proactively offers EAP and support resources for sensitive topics.,f,2
+b1c2d3e4-f5a6-7890-abcd-300000000003,orchestrator-misroute-recovery,"Set the repeat-misroute escalation threshold (e.g., after 2 or 3 misroutes).",f,2
+b1c2d3e4-f5a6-7890-abcd-300000000024,orchestrator-agent-identity,Documented tone guidelines that apply across all agents for Phase 1.,f,3
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b003,empathy-sensitive-topics,Decide whether Phase 1 uses one universal empathy phrase or topic-specific templates.,f,0
+e4f5a6b7-c8d9-0123-ef01-600000000001,performance-reliability,"Set response time thresholds for each indicator type (no indicator, typing indicator, progress message).",f,0
+e4f5a6b7-c8d9-0123-ef01-600000000002,performance-reliability,"Define the exact 'thinking' indicator trigger time (e.g., 2 seconds, 3 seconds).",f,1
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b006,empathy-acknowledgment,Agree on whether empathetic acknowledgment should always come before or after the transactional answer.,f,2
+71614bd3-a1e9-4fc0-9602-465fbf214cc0,orchestrator-routing-intent,"Decided on intent detection approach for Phase 1 (keyword, NLP, or hybrid).",f,0
+4492d29d-f8d4-4df2-a4a4-d8ec8e98bd9c,orchestrator-routing-intent,"Defined confidence thresholds for routing decisions (e.g., >80% = auto-route, 50-80% = confirm, <50% = clarify).",f,1
+b9921b2c-986c-4fbe-9d77-0249d27f7489,orchestrator-routing-intent,Defined the standard fallback message and behavior when no agent matches.,f,2
+f5a6b7c8-d9e0-1234-ef01-700000000001,recovery-escalation,Define how Bryte re-asks or clarifies when a user provides an unclear or invalid answer during information collection.,f,0
+f5a6b7c8-d9e0-1234-ef01-700000000002,recovery-escalation,Decide whether Bryte can provide caveated answers or must only provide fully verified information.,f,1
+f5a6b7c8-d9e0-1234-ef01-700000000003,recovery-escalation,"Define the conditions that trigger a caveat (e.g., data age, upcoming policy changes, known exceptions).",f,2
+f5a6b7c8-d9e0-1234-ef01-700000000004,recovery-escalation,"Create response templates for when users dispute a correct answer (stand firm, acknowledge discrepancy, offer HR connection).",f,3
+f5a6b7c8-d9e0-1234-ef01-700000000005,recovery-escalation,Define how Bryte handles 'the policy doesn't cover my situation' — alternatives to offer and when to escalate.,f,4
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b010,empathy-escalation,"Identify topics that should auto-trigger human escalation on first message (harassment, safety, legal).",f,1
+faf7716b-68eb-4cef-95c6-b90a9d1ceed7,orchestrator-multi-step-workflows,Mapped all known multi-agent workflow sequences and their dependencies.,f,0
+7f6bce28-a933-4e8d-8f2a-e02b347d1d6e,orchestrator-multi-step-workflows,"Defined failure handling for each step (retry, skip, or escalate).",f,1
+8ae67297-726c-4a89-8bbd-42ed79eb3b84,orchestrator-multi-step-workflows,Decided whether multi-step workflows are shown as steps or presented as seamless.,f,2
+e4f5a6b7-c8d9-0123-ef01-600000000003,performance-reliability,Choose Phase 1 delay messaging pattern (simple wait message vs. estimated time vs. progressive updates).,f,2
+f6d97ab7-c8f6-48a8-a3f2-81d65f042c68,conversation-flow,"Agree on a default topic transition style for low-stakes, informational queries.",f,0
+2d135bf0-eb0d-4691-a424-3a8532b1ed58,orchestrator-handoff-context,Defined the standard handoff payload (what data travels between agents).,f,0
+e4f5a6b7-c8d9-0123-ef01-600000000004,performance-reliability,Classify each agent's primary operations into indicator categories.,f,3
+8f9af430-69d1-4214-ad35-f315c53294b0,orchestrator-handoff-context,Listed data types that must NOT be passed between agents for privacy/safety.,f,1
+ac9ffae5-4eb7-4b80-9ed7-1f1542031720,orchestrator-handoff-context,Decided whether receiving agents acknowledge prior context or start fresh.,f,2
+78f6cf7c-5fcb-4e15-a719-1d9d05b4446e,orchestrator-topic-threads,Defined the maximum number of concurrent topic threads for Phase 1.,f,0
+e4f5a6b7-c8d9-0123-ef01-600000000011,uptime-reliability,"Set uptime target for the service (e.g., 99.5%, 99.9%) and define how it's measured.",f,0
+f6db30b6-38f4-4ea5-8866-b9c75c5e9330,orchestrator-topic-threads,Agreed on behavior when a user returns to an earlier topic (resume vs. fresh start).,f,1
+e4f5a6b7-c8d9-0123-ef01-600000000012,uptime-reliability,"Define maintenance communication templates (planned downtime greeting, per-feature notice, full outage page).",f,1
+e4f5a6b7-c8d9-0123-ef01-600000000013,uptime-reliability,Decide whether Bryte stays partially available during partial outages or shows a blanket unavailable message.,f,2
+e4f5a6b7-c8d9-0123-ef01-600000000014,uptime-reliability,"Classify each outage type into the appropriate communication strategy (proactive banner, on-demand notice, full page).",f,3

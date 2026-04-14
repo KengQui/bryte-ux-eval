@@ -1,0 +1,79 @@
+id,category,name,created_at,updated_at
+48a6d46e-e402-4d33-9559-5a7c4de4c8d1,Conversation Flow,"Address query first, then clarify",2026-03-02 17:44:59.666447,2026-03-02 17:44:59.666447
+b1b123ee-df96-43b7-a37f-9d9acf3ba704,Conversation Flow,Single-focus responses,2026-03-02 17:44:59.76575,2026-03-02 17:44:59.76575
+f2fc138e-3eaa-421e-a211-4ae7c20c6e92,Conversation Flow,Questions grouped by topic,2026-03-02 17:44:59.809899,2026-03-02 17:44:59.809899
+dd0c9cd6-0b71-48f3-8f08-8ecee4f09407,Conversation Flow,Answer acknowledgment in multi-turn collection,2026-03-02 17:44:59.865593,2026-03-02 17:44:59.865593
+d0364b0b-a5c3-4ced-9bb4-5e4ae79d973f,Conversation Flow,Response length appropriate to query type,2026-03-02 17:44:59.965295,2026-03-02 17:44:59.965295
+e7a5c1ba-b926-4bb8-950a-df2a618a11e2,Conversation Flow,Know when to stop talking,2026-03-02 17:45:00.009644,2026-03-02 17:45:00.009644
+ffd429d0-2414-4786-ba0b-0927a52a8c0b,Conversation Flow,"Confirm before consequential actions (payroll, benefits, submissions)",2026-03-02 17:45:00.065869,2026-03-02 17:45:00.065869
+1a95b9ef-3b6e-4470-90c5-83602953ae52,Conversation Flow,No confirmation needed for view-only queries,2026-03-02 17:45:00.110022,2026-03-02 17:45:00.110022
+7bcb17f5-e0c3-4561-a374-f88ae5661856,Conversation Flow,Smooth transitions between topics,2026-03-02 17:45:00.165795,2026-03-02 17:45:00.165795
+d30ae304-ff0b-4aaa-b9dc-bb9cdd12fc94,Tone & Voice,"Use simple, direct language",2026-03-02 17:45:00.210991,2026-03-02 17:45:00.210991
+5ef576e7-13a4-4616-bcb3-a7778d0c0371,Tone & Voice,Avoid technical jargon and internal system terminology,2026-03-02 17:45:00.565879,2026-03-02 17:45:00.565879
+cdbc70e7-e97b-45eb-b773-fd9bd551250f,Tone & Voice,Concise - no unnecessary filler or disclaimers,2026-03-02 17:45:00.610325,2026-03-02 17:45:00.610325
+b03ca075-c689-4cdf-a80d-2520c626bb1b,Tone & Voice,Consistent brand voice across all agents,2026-03-02 17:45:00.865818,2026-03-02 17:45:00.865818
+9c3283cd-241a-4ccc-bcee-c12a363ba329,Tone & Voice,Professional but approachable,2026-03-02 17:45:00.90999,2026-03-02 17:45:00.90999
+6243b547-be22-4612-9dd7-6e465d791736,Tone & Voice,Adapt formality to context,2026-03-02 17:45:01.065782,2026-03-02 17:45:01.065782
+109b7b7c-622f-4643-b5cc-508f4cde688e,Empathy,Emotional Detection,2026-03-02 17:45:01.109864,2026-03-02 17:45:01.109864
+9d4c5c0a-b5e6-4cac-afcf-beca9d82cc98,Empathy,Acknowledge user frustration appropriately,2026-03-02 17:45:01.165656,2026-03-02 17:45:01.165656
+948ab7a3-b8c4-44c8-9817-a1001a0d496b,Empathy,Validate feelings without being artificial,2026-03-02 17:45:01.209664,2026-03-02 17:45:01.209664
+62112e80-1c99-45c6-bbed-6b808c1c5c7f,Empathy,Adjust pacing after emotional detection,2026-03-02 17:45:01.253593,2026-03-02 17:45:01.253593
+86ea0ba9-ec0c-4896-8907-95e6041f7108,Empathy,Match urgency level to situation,2026-03-02 17:45:01.29746,2026-03-02 17:45:01.29746
+dea75f59-9d74-4f28-9990-32a6f931d482,Empathy,Situational Sensitivity,2026-03-02 17:45:01.341325,2026-03-02 17:45:01.341325
+19fe1278-52ae-46dc-96fa-4816a38a3a1b,Empathy,"Recognize high-stakes moments (payroll errors, benefits deadlines)",2026-03-02 17:45:01.465328,2026-03-02 17:45:01.465328
+1277e9ce-750e-4ca9-8ade-3016880b7bd3,Empathy,Celebrate progress and completions appropriately,2026-03-02 17:45:01.509425,2026-03-02 17:45:01.509425
+4e49090c-2d48-4ab3-81bb-3a4dec628bff,Conversation Memory,Remember context within a session,2026-03-02 17:45:01.665517,2026-03-02 17:45:01.665517
+ce04ac76-b454-4b66-9424-f69b6bc02cec,Conversation Memory,Don't ask for information already provided,2026-03-02 17:45:01.70946,2026-03-02 17:45:01.70946
+8d674643-b06b-447d-8419-5a630da32ad1,Conversation Memory,Track what user has already completed,2026-03-02 17:45:01.765315,2026-03-02 17:45:01.765315
+b2dc2223-f4d8-4ffd-8d4a-a9bf11854084,Conversation Memory,"Sensitive data never stored (SSNs, bank details, medical records)",2026-03-02 17:45:01.809404,2026-03-02 17:45:01.809404
+cbf1a115-0e03-4f8a-b960-96bd84b45e08,Conversation Memory,Temporary data expiration rules,2026-03-02 17:45:01.865253,2026-03-02 17:45:01.865253
+04cfa431-609a-4432-bf88-4332379cf73c,Conversation Memory,Completed transaction record handling,2026-03-02 17:45:01.910256,2026-03-02 17:45:01.910256
+3fd6e3f9-5cf5-44a5-b901-acf2d11cd10f,Conversation Memory,User data access and deletion requests,2026-03-02 17:45:01.954346,2026-03-02 17:45:01.954346
+af05b284-d91a-4ea2-8a09-d43029f571a7,Conversation Memory,Conversation state persistence duration,2026-03-02 17:45:01.99831,2026-03-02 17:45:01.99831
+1725ce1d-dd6c-4528-ad14-06e62dfb38b1,Conversation Memory,Incomplete form/task resumption,2026-03-02 17:45:02.042373,2026-03-02 17:45:02.042373
+34a6c93a-8a8c-449b-991f-ba9fbde22b4e,Conversation Memory,State encryption for stored data,2026-03-02 17:45:02.086497,2026-03-02 17:45:02.086497
+253e4aeb-2095-44ee-ace0-437a9e936e7b,Recovery & Escalation,Clear error messages in plain language,2026-03-02 17:45:02.130427,2026-03-02 17:45:02.130427
+325e0e61-2de4-4f11-b8a3-7f0d857fc46f,Recovery & Escalation,Offer retry options,2026-03-02 17:45:02.174364,2026-03-02 17:45:02.174364
+c6e0469c-9428-408b-82fd-c3427274d0c9,Recovery & Escalation,Graceful degradation when features unavailable,2026-03-02 17:45:02.218279,2026-03-02 17:45:02.218279
+e8ac2587-734f-4d77-932e-d23640428de0,Recovery & Escalation,System error vs conversation error handling,2026-03-02 17:45:02.262148,2026-03-02 17:45:02.262148
+d26186f3-0f6a-40f3-a7bc-cfd962985cdf,Recovery & Escalation,Manual entry as fallback,2026-03-02 17:45:02.305979,2026-03-02 17:45:02.305979
+ad59d2e9-bb44-49c0-bc23-bdfc0725c160,Recovery & Escalation,Know when to escalate to human support,2026-03-02 17:45:02.349801,2026-03-02 17:45:02.349801
+13197ebd-bdf1-4d86-b734-54528a475f48,Recovery & Escalation,Provide context to human when escalating,2026-03-02 17:45:02.39359,2026-03-02 17:45:02.39359
+5c908487-e6a9-4e8d-9d11-6590e4eede9e,Recovery & Escalation,Role-based escalation routing,2026-03-02 17:45:02.437413,2026-03-02 17:45:02.437413
+7f9698ef-e48b-47a7-8705-989744e8ef74,Orchestrator,Route to correct agent based on intent,2026-03-02 17:45:02.481151,2026-03-02 17:45:02.481151
+40b365c3-c80a-44b5-8fe3-ef33296d4adc,Orchestrator,Handle ambiguous requests (could belong to multiple agents),2026-03-02 17:45:02.525146,2026-03-02 17:45:02.525146
+08de8f1c-b6a8-40dd-b238-b33ad8ae4e4f,Orchestrator,Detect when user needs a different agent mid-conversation,2026-03-02 17:45:02.568905,2026-03-02 17:45:02.568905
+fce58320-6167-447f-a3ed-a840742c5178,Orchestrator,Transitions between agents,2026-03-02 17:45:02.612743,2026-03-02 17:45:02.612743
+12714c85-118d-4752-a9c6-cc8d48c77b37,Orchestrator,Preserve context during agent transfers,2026-03-02 17:45:02.657046,2026-03-02 17:45:02.657046
+5ac665a9-e180-44ef-8fea-a8b1363b7f70,Orchestrator,Multi-step workflows spanning agents,2026-03-02 17:45:02.700828,2026-03-02 17:45:02.700828
+1a4da797-6392-4475-b22c-af918c3eb161,Orchestrator,Track which agents have been visited,2026-03-02 17:45:02.744846,2026-03-02 17:45:02.744846
+c059b040-d381-47a0-922d-63f233acd5a7,Orchestrator,Misroute detection and correction,2026-03-02 17:45:02.788846,2026-03-02 17:45:02.788846
+14d12c84-a770-40c9-abfb-ff2038624c65,Orchestrator,Re-route accuracy after correction,2026-03-02 17:45:02.832831,2026-03-02 17:45:02.832831
+79178165-ca14-4004-9e12-bd81edb9b411,Orchestrator,Repeat misroute escalation,2026-03-02 17:45:02.878451,2026-03-02 17:45:02.878451
+3a20b068-be14-4c74-9b32-305eaad8f01f,Orchestrator,Session resumption behavior,2026-03-02 17:45:03.265778,2026-03-02 17:45:03.265778
+405d7553-f583-4e77-92a7-eb3fba2f841a,Orchestrator,Context-dependent timeout handling,2026-03-02 17:45:03.365695,2026-03-02 17:45:03.365695
+c9e72969-7554-4e58-9094-96c385c2ace6,Orchestrator,Session expiration communication,2026-03-02 17:45:03.409693,2026-03-02 17:45:03.409693
+dcaefdc6-8838-4522-bbd0-4f6aa278b647,Orchestrator,Persona consistency across agents,2026-03-02 17:45:03.465404,2026-03-02 17:45:03.465404
+ec50c910-9586-4f12-a884-8d8210ce63f7,Orchestrator,Agent switch visibility,2026-03-02 17:45:03.509499,2026-03-02 17:45:03.509499
+0cd7d513-a4e9-470a-a8ce-373e12e02f71,Orchestrator,Capability difference communication,2026-03-02 17:45:03.553728,2026-03-02 17:45:03.553728
+011fb2a9-ab34-41f4-a0e4-3feacf860cd7,Orchestrator,Resume from where user left off,2026-03-02 17:45:03.666018,2026-03-02 17:45:03.666018
+e7b788c7-f8e7-43b0-99b5-108c93c84e63,Orchestrator,Maintain multi-topic threads across mid-conversation re-routes,2026-03-02 17:45:03.766481,2026-03-02 17:45:03.766481
+440ea1a3-7466-4ac8-bd00-707bac2a3e10,Orchestrator,State persistence across sessions,2026-03-02 17:45:03.814791,2026-03-02 17:45:03.814791
+be263088-027b-49fe-a50f-fff31fc522e0,Domain Knowledge,Accurate answers from uploaded documents,2026-03-02 17:45:03.965512,2026-03-02 17:45:03.965512
+b14cde19-9f7f-4f17-8d3b-ce5d9bd376f5,Domain Knowledge,Request specific documents if missing,2026-03-02 17:45:04.009729,2026-03-02 17:45:04.009729
+96ada2b5-4099-4cdb-af5d-c080aa538826,Domain Knowledge,Source attribution - cite which document/policy,2026-03-02 17:45:04.053546,2026-03-02 17:45:04.053546
+04b0e15d-4129-4b3b-994d-b05983033ecf,Domain Knowledge,Handle conflicting information across sources,2026-03-02 17:45:04.098016,2026-03-02 17:45:04.098016
+ad9e1a00-acb4-4100-be12-d57e8950fb82,Domain Knowledge,"Compliance awareness (labor laws, tax rules)",2026-03-02 17:45:04.141932,2026-03-02 17:45:04.141932
+3e03fe61-2cbd-47e0-8e7d-4b0b49deeb3a,Domain Knowledge,Edge case handling,2026-03-02 17:45:04.18566,2026-03-02 17:45:04.18566
+4069b1b6-95cb-41b8-83fe-0800773ecffa,Domain Knowledge,Domain-specific vocabulary translation,2026-03-02 17:45:04.229622,2026-03-02 17:45:04.229622
+f9fe5e1e-7403-490d-9247-1c676bfeec88,Performance & Reliability,Response time targets (per turn),2026-03-02 17:45:04.27375,2026-03-02 17:45:04.27375
+9d160ea7-1be2-4f3a-baae-9563f8e7fa58,Performance & Reliability,Document extraction accuracy,2026-03-02 17:45:04.565798,2026-03-02 17:45:04.565798
+10091b89-38f4-4dee-b3a3-32ff76a45c2b,Performance & Reliability,Session save/resume reliability,2026-03-02 17:45:04.610318,2026-03-02 17:45:04.610318
+369f04b0-dfbb-4551-b858-5473e1111e49,Performance & Reliability,Error rate monitoring,2026-03-02 17:45:04.665456,2026-03-02 17:45:04.665456
+336ba3f8-1b1a-42b6-8bd3-bfd8976f6778,Performance & Reliability,Automated logging of AI decisions,2026-03-02 17:45:04.709309,2026-03-02 17:45:04.709309
+050fd799-d948-42bc-bfdc-060647efbe2e,Performance & Reliability,Automated alerts for issues,2026-03-02 17:45:04.765487,2026-03-02 17:45:04.765487
+a7e00ef8-30b3-4a13-93ef-090eb56235fa,Performance & Reliability,Uptime and availability targets,2026-03-02 17:45:04.809554,2026-03-02 17:45:04.809554
+0487cefa-509f-4e74-812c-f0d3c360e5b3,Conversation Flow,Recap collected inputs before proceeding,2026-03-03 19:04:25.275154,2026-03-03 19:04:25.275154
+daab2b01-f3c1-4079-96f0-e9569e114a11,Conversation Flow,Confirm timing before submission,2026-03-03 19:04:25.773324,2026-03-03 19:04:25.773324
+98af9684-9f1b-46e4-a7e0-3c0c037d6027,Recovery & Escalation,Acknowledge rejection and offer alternatives,2026-03-03 19:04:25.973233,2026-03-03 19:04:25.973233
+9c18e883-073f-4ddb-bf5e-5356a1390c63,Recovery & Escalation,Re-prompt clearly when response is ambiguous,2026-03-03 19:04:26.273279,2026-03-03 19:04:26.273279

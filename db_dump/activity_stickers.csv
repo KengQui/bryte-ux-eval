@@ -1,0 +1,278 @@
+id,section_id,content,author_name,color,position_x,position_y,created_at,is_example,author_id
+0bd33a24-97bf-4b2f-a5b2-64d5197a2d49,pr-sm-2-dp2,Nothing works,Kadence,yellow,0,0,2026-03-02 23:46:06.409275,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+f7eb374c-0c74-464c-8cbb-e7fd6766e815,cf-ad-1,"Agree. If the user clearly moved on, asking 'are you done?' feels patronizing.",Alex,blue,4,3,2026-02-18 23:05:13.048012,f,
+f5a6b7c8-d9e0-1234-ef01-600000000004,re-s2,"Be careful with caveats. If every answer says 'verify with HR,' users will stop trusting Bryte entirely.",Taylor,pink,1,0,2026-02-23 18:26:59.736056,t,
+4ef25b3b-49a2-4a2c-92ec-572d6b229441,drp-sm-1,"I agree with Rahul that we have to fetch data from the system record, and let user fix/update it if incorrect. However, if fetching data is unrealistic for R105, then all information we're masking in our current system shouldn't be stored.",Sohee Kang,green,0,0,2026-02-23 13:29:36.218782,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+d21a0314-9ccb-4e81-8ec4-061880ae17b2,cf-tp-4,"It's balanced on the weight of what's being worked on. My ADHD brain wants to switch topics frequently, but I want my AI to protect me from going too far off the rails when I'm working on something big.
+
+This should be determined agent to agent based on how heavy of an interaction pattern it has. When should the agent exit: Immediately? Or caution? Or completely lock in and require some type of save?",Dylan,yellow,0,0,2026-02-19 15:24:28.639119,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+d3192ff2-1634-415c-8067-c8f8c7005daf,qg-s3,Re-ask with guidance and an example format is the way to go. Don't assume what 'the usual time' means.,Jordan,blue,1,4,2026-02-19 15:51:04.077877,t,
+c16640ca-bc0e-4338-bcce-ec2847ad7309,qg-ad-1,Asking start date and end date separately feels tedious. But rules are rules for Phase 1.,Sam,green,4,0,2026-02-19 15:51:04.267196,t,
+68631be5-b3ca-4594-8e4b-309293403ff8,qg-s3,"My thoughts for Phase-1 is that if user voluntarily provides multiple answers related to ongoing flow, agents should extract, acknowledge and confirm. However, agent should not nudge user to give multiple answers (atleast for phase-1)",Rahul Garg,green,0,0,2026-02-24 05:14:06.047535,f,7d14d924-0983-42ff-8df9-9687267d3df4
+c3d4e5f6-a7b8-9012-cdef-012345678901,cc-s2,I prefer 'I'm about to...' — it's more direct and clearly signals that an action is about to happen.,Alex,green,0,0,2026-02-19 20:29:37.168494,t,
+f5a6b7c8-d9e0-1234-ef01-600000000005,re-ad-1,Disagree. A caveated answer is way better than no answer. Users can decide for themselves.,Sam,yellow,0,0,2026-02-23 18:27:00.035736,t,
+9afe4ab4-91d4-4f0a-8cb7-9658fa5d6677,orch5-s1,"Show progress steps in Phase 1. Transparency builds trust, and we'll need it for debugging anyway.",Alex,yellow,3,3,2026-02-23 16:28:02.731874,t,
+7bb308a0-7ae9-4f92-91f4-b2dcebb6c53c,orch5-s2,Escalate to a human on failure. Automated retries are risky for payroll — better to get a person involved.,Taylor,pink,4,4,2026-02-23 16:28:02.781086,t,
+454551cb-657d-42a5-986f-8d850f18e20f,orch5-ref-1,"We should also add the 'Address Change' workflow — it touches HR, Benefits, and sometimes Payroll.",Sam,green,1,4,2026-02-23 16:28:02.82072,t,
+811262bf-ebe4-43a2-9c7b-3c75a7b56b26,drp-s6,"Does tab close mean = closing the side panel? Or is it about browser tab? Considering out responsive layout, it must be about closing the browser tab, but I do need a confirmation fro you @Kengqui",Sohee Kang,yellow,0,0,2026-02-23 17:40:21.751613,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+f5a6b7c8-d9e0-1234-ef01-600000000006,re-s3,Always acknowledge the discrepancy. Saying 'the policy says X' when their manager said Y just makes them feel gaslit.,Riley,purple,0,0,2026-02-23 18:27:00.135835,t,
+f5a6b7c8-d9e0-1234-ef01-600000000002,re-s1,Re-ask with an example is safer for Phase 1. We might not have historical data for every employee yet.,Morgan,green,1,0,2026-02-23 18:26:58.835849,t,
+9a09166b-72c8-4202-a80b-418d1e16c4cc,orch7-s3,Tracking 2–3 threads feels like the sweet spot for Phase 1. It covers most real conversations without over-engineering it.,Morgan,purple,1,3,2026-02-24 07:50:52.55317,t,
+c2d14824-d4d6-49e1-881d-c3e4a36650c8,ee-sm-1,"Alternatively, we can lets users know where in the application, they can find the information / do a task. Give navigations links",Rahul Garg,green,0,0,2026-02-24 07:26:44.783173,f,7d14d924-0983-42ff-8df9-9687267d3df4
+f5a6b7c8-d9e0-1234-ef01-600000000007,re-s4,"Suggesting alternatives is a must. 'Sorry, policy doesn't cover it' with nothing else is a terrible dead end.",Jordan,orange,0,0,2026-02-23 18:27:00.235388,t,
+f5a6b7c8-d9e0-1234-ef01-600000000008,re-ad-2,"We can't always defer to the manager. Sometimes the manager is wrong, and the employee needs the real answer.",Alex,blue,0,0,2026-02-23 18:27:00.335347,t,
+f5a6b7c8-d9e0-1234-ef01-600000000003,re-s2,Source dates on answers would be amazing. Users deserve to know how fresh the data is.,Alex,orange,0,0,2026-02-23 18:26:59.235897,t,
+96b1e98a-a864-4774-b353-1a26a254f724,qg-s1,"A quick 'Got it' before the next question makes it feel like a real conversation, not an interrogation.",Morgan,yellow,0,0,2026-02-23 14:25:59.461036,t,
+511a2f47-b2ca-490d-92e6-57123c63a7ee,orch7-s3,I'd rather start with 1 thread and add more if user research shows people actually jump around that much.,Taylor,orange,3,0,2026-02-24 07:50:52.596273,t,
+c8db37d1-4cc7-489d-afdf-59c0ab502a0a,orch7-s1,"Seamless resume is the dream, but let's start with fresh-start in Phase 1. We can add thread memory once we see how users actually behave.",Sam,green,3,0,2026-02-24 07:50:52.639123,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a519,emp-s4,"Repetition is one of the clearest frustration signals. If someone asks the same thing 3 times, something is wrong.",Jordan,pink,0,0,2026-02-21 04:41:19.316537,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a502,emp-s1,"Acknowledge first, solve second. Jumping straight to problem-solving feels dismissive.",Alex,blue,1,0,2026-02-21 04:41:17.51744,t,
+d4e5f6a7-b8c9-0123-defa-123456789012,cc-s2,'Just to confirm' feels warmer. 'I'm about to' sounds like a warning.,Taylor,pink,1,0,2026-02-19 20:29:37.221486,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a508,emp-ad-2,Keyword detection is a good start for Phase 1. We can always add subtle cue detection later.,Morgan,yellow,0,0,2026-02-21 04:41:18.916831,t,
+43c310d1-1871-4deb-8baa-fe8a7a32a7c5,qg-s1,"To manage cognitive load, I don't think asking 3-4 things at a time doesn't make sense, but obvious pairs (group) would definitely decrease the time to get value, so I vote for ""Group related fields""
+
+- Start & end date
+- Start & end time
+- Address (Street, City, Zip, State altogether)
+- etc.",Sohee Kang,pink,0,0,2026-02-20 19:29:30.205866,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+0af79c60-12a4-41bd-b83e-695231cdd9d9,qg-ref-1,"Most of the agents above would need the question grouping at some point, but not all the time. The question grouping is more about ""What question"" was asked by the agent, rather than which agent should group question.",Sohee Kang,green,0,0,2026-02-20 19:33:32.422119,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+dd0e5a4d-c794-468a-8168-4d60e2f9a2f9,qg-s1,"I vote for Group related fields as the agent can always clarify again if a required field is not collected. For example, if asking for start and end and I only provide the start, it can clarify back with me to provide the end date.
+
+Much simpler for me to know what I need to provide on the first go!",Dylan,orange,0,0,2026-02-20 20:06:43.465159,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+3dab1933-192f-455b-9a1b-3239db33ed14,qg-ref-1,"Agreed with Sohee. We should instead define this by the type of question, not the agent.
+
+Does the single message intent require < = 2 inputs? Then ask for both in a single turn
+
+Does the single message intent require > 2 inputs? Break them out step by step and group related chains of info
+
+Does the single message intent require a full set of info to make sense to the user? Then do it in a single chain. Example: Address, always provided as a Street, City, State, Zip.",Dylan,orange,0,0,2026-02-20 20:15:16.51271,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+5461dada-ca98-48f6-b3f6-cbbc5b450586,qg-s3,"Fosters trust in using agents to accomplish tasks, this could be changed further in Ready's AI lifecycle when we have consistent usage but encourages trust to confirm now.",Dylan,orange,0,0,2026-02-20 20:17:47.027061,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+ca562dfa-07ca-4118-a826-d8b1d58bcc7b,qg-s2,"Heavily dependent on the information load of the agent. Is the agent only for requesting time off? Then no need to confirm previous selections until the final request.
+
+Is the agent setting up a bank account? Then the agent should always confirm the previous action and summarize at the end.
+
+Prevents information burnout and repetition while still enforcing safe standards.",Dylan,orange,0,0,2026-02-20 20:19:36.192378,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+221bef79-33d2-4a21-98f0-9cce5835a31d,qg-s4,"I might want to change a part of a longer chain I gave after all the information is corrected, the 'oh crap wait I need Monday off too' style change.
+
+Critically HOW the agent recaps needs UX input, I don't believe simple text response is clean and we could build it (extend) into the agent framework that tool inputs can be marked as 'Recap', which enforces that before the tool is called the preview info is displayed.",Dylan,orange,0,0,2026-02-20 20:27:10.03966,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+c5a73d36-30cf-48a2-bb73-2200515349fb,cf-s1,"Silent switch for single response or set action tasks.
+
+BUT if the user is doing a heavy task within a single tool and has not yet completed the inputs, then Bryte should confirm before switching, similar to a save warning.",Dylan,orange,0,0,2026-02-20 20:30:21.240818,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+f2ee9d4e-87a2-4eee-a812-2f960e62d53c,cf-ad-1,"I don't think this should be a hard line requirement, this can differ based on the goal of the user in a conversation. (If I'm working on Open Enrollment, I really don't want Bryte to suddenly jump into a completely different conversation)
+
+Same as previous note.",Dylan,orange,0,0,2026-02-20 20:31:12.411596,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+77ec7f23-6ef6-4a94-aa6e-df012cb14037,cf-ref-1,"Any agent that is updating an employee's pay information (Direct Deposit, Deductions, Earnings, Taxes) needs confirmation before switching.
+
+For MSS, any action that is going to impact either the company setup (New Schedules, Bank Accounts, Profiles <- Examples of many)",Dylan,orange,0,0,2026-02-20 20:31:57.715171,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+a6093f8f-993a-4fbd-86b8-4276912c1fcb,cf-s2,"**Must confirm**, do not give the user option and nudge them into completing the action first. This prevents complications in conversational patterns that could be really confusing.",Dylan,orange,0,0,2026-02-20 20:32:07.766148,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a507,emp-ad-1,Strongly agree. Skipping the empathy step makes the bot feel transactional.,Taylor,green,0,0,2026-02-21 04:41:17.917051,t,
+h8i9j0k1-l2m3-4567-nopq-567890123456,cc-s5,Full summary at the end is the safest bet for Phase 1. Let the user see everything before committing.,Sarah,yellow,0,0,2026-02-20 18:55:47.87533,t,
+i9j0k1l2-m3n4-5678-opqr-678901234567,cc-s5,Step-by-step confirmation would drive me crazy for a simple PTO request. Save that for complex flows later.,Jordan,blue,1,0,2026-02-20 18:55:48.175352,t,
+7e4458a1-219f-4d59-8393-c6d9761a9ab0,cf-s2,We MUST confirm before switching away from any write action. Too risky to lose data mid-process.,Morgan,pink,2,0,2026-02-19 20:49:49.009686,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a516,emp-ad-1,"Disagree for simple questions. If I ask about PTO balance and I'm mildly annoyed, just give me the answer.",Sam,orange,1,0,2026-02-21 04:41:18.616916,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a509,emp-ad-2,Disagree — 'Fine' and 'Whatever' are super common frustration signals. We'd miss a lot.,Alex,blue,1,0,2026-02-21 04:41:19.117175,t,
+f81bb403-5c66-4b0b-8335-0863e01de14e,drp-s3,"As long as we don't save PII, then I think it's fine. If a user wants all details, then the agent can fetch the data from the system of record. :-)",Sohee Kang,yellow,0,0,2026-02-23 17:51:33.929768,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a503,ee-s1,"After 8 messages with no resolution, the bot should absolutely offer a human. Don't make people ask.",Jordan,pink,0,0,2026-02-21 04:41:21.516913,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a531,ee-sm-1,"The medical emergency one is interesting — is it escalation because of sensitivity, or because of time pressure?",Alex,blue,0,0,2026-02-21 04:41:23.916675,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a513,stl-ref-1,We should also flag the I-9 Agent. New hires might be stressed about compliance deadlines.,Riley,orange,1,0,2026-02-21 04:41:25.716422,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a525,ee-s2,Passing conversation context to the human agent is crucial. Nobody wants to repeat themselves.,Morgan,yellow,1,0,2026-02-21 04:41:22.017209,t,
+6f73a59e-a876-4600-9b84-9515a2938a77,qg-s2,"An acknowledgement is important before any sort of extended 'thinking' if the AI cannot respond immediately with the next steps, we should add something like, ""Thanks for the answer, let me verify"" or ""Sounds good, let me see if that date is available"". Examples would be after uploading a file that needs to be parsed.",Kadence,purple,0,0,2026-02-25 00:35:17.210735,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a533,stl-s2,Offering outplacement services proactively shows the company cares. Don't wait for someone to ask while they're reeling.,Morgan,yellow,0,0,2026-02-21 04:41:24.416876,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a528,ee-s4,"After 2 failed sessions, just offer the human. 3 is too many for something that clearly isn't working.",Jordan,pink,0,0,2026-02-21 04:41:22.617909,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a524,ee-s2,"If someone says 'I want to talk to a person,' just do it. Don't try to keep them with the bot.",Taylor,green,0,0,2026-02-21 04:41:21.816607,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a530,ee-ad-2,Harassment and discrimination should absolutely auto-trigger escalation. No debate.,Taylor,green,0,0,2026-02-21 04:41:23.619007,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a515,stl-sm-1,"The harassment message is clearly sensitive, but it also needs fast action. It could go in either bucket.",Alex,blue,1,0,2026-02-21 04:41:25.916835,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a521,emp-s5,Frustration and urgency feel different and need different responses. A frustrated user wants to be heard; an urgent user wants speed.,Taylor,green,0,0,2026-02-21 04:41:20.316827,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a514,stl-sm-1,Medical leave is tricky — could be routine (planned surgery) or deeply emotional (serious diagnosis). Context matters.,Taylor,pink,0,0,2026-02-21 04:41:25.816619,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a510,stl-ad-1,One phrase is fine for Phase 1. We can refine later once we know which topics actually need different language.,Sam,green,0,0,2026-02-21 04:41:25.416655,t,
+bc3f289c-99a7-4a85-9fc4-a7baa00b1f54,ee-tp-4,Suggestion,Rahul Garg,yellow,0,0,2026-02-24 07:33:01.873731,f,7d14d924-0983-42ff-8df9-9687267d3df4
+56255486-598a-4c53-8342-a95665869efe,rv-sm-1-dp2,An item that is multi-step or requires a detailed answer with nuances.,Dylan,yellow,0,0,2026-02-26 14:37:36.625597,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a529,ee-ad-1,"Agree completely. If someone asks for a human, don't play 'let me try one more thing.' Respect their choice.",Morgan,yellow,0,0,2026-02-21 04:41:23.017331,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a512,stl-ref-1,Leave Agent and RdyMyPayInfo are the obvious ones — those handle bereavement and payroll errors.,Morgan,yellow,0,0,2026-02-21 04:41:25.616788,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a504,ee-s1,We need to define what 'distress signals' actually are before we can build this. Keywords? Message count? Both?,Sam,purple,1,0,2026-02-21 04:41:21.717153,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a534,stl-s3,A planned knee surgery isn't the same as a serious diagnosis. Treating everything under 'medical' as sensitive dilutes the empathy.,Taylor,pink,0,0,2026-02-21 04:41:24.516443,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a527,ee-s3,"Even for harassment, give options. Some employees may want to know reporting channels before talking to someone.",Riley,orange,1,0,2026-02-21 04:41:22.216727,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a536,stl-s3,"Context should matter — if we blanket every medical topic with empathy, it starts to feel robotic rather than genuine.",Sam,green,2,0,2026-02-21 04:41:24.916609,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a517,stl-ad-1,Disagree. Bereavement and a routine medical leave are worlds apart emotionally. One phrase can't cover both.,Taylor,pink,1,0,2026-02-21 04:41:25.516881,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a518,stl-s4,A brief acknowledgment never hurts. Even 'I hear you' before the answer takes one second and shows you're listening.,Riley,blue,1,0,2026-02-21 04:41:25.216662,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a511,stl-s4,"If someone says 'just tell me who to call,' don't add an empathy preamble. Read the room.",Jordan,purple,0,0,2026-02-21 04:41:25.016585,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a532,ee-sm-1,"Severance questions should auto-escalate. People being laid off need a human, not a bot.",Jordan,pink,1,0,2026-02-21 04:41:24.016835,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a537,ee-ad-3,Soft suggestion is safer. 'I think you should speak with someone' might alarm the user unnecessarily.,Riley,blue,0,0,2026-02-21 04:41:23.816983,t,
+99b832b0-a525-4537-98c0-7efdabf9592a,orch7-s2,Asking 'which topic?' feels bad. Even remembering the last 2 topics would be a big UX improvement.,Jordan,blue,1,0,2026-02-24 07:50:52.681669,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a505,stl-s1,Topic-tailored empathy is the right call for bereavement. 'I'm sorry to hear that' feels too generic when someone's parent has died.,Taylor,pink,0,0,2026-02-21 04:41:24.216703,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a526,ee-s3,"Harassment should auto-escalate, no question. The bot should not be a barrier.",Alex,blue,0,0,2026-02-21 04:41:22.116904,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a506,stl-s1,Can we afford to maintain separate response templates for each sensitive topic? That's a lot of content work.,Riley,orange,1,0,2026-02-21 04:41:24.320521,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a523,emp-sm-2,The 'Fine' and 'k' responses are tricky — could be frustration or just how someone texts. Context matters.,Alex,blue,0,0,2026-02-21 04:41:21.116926,t,
+0fa8149e-384d-408d-9c27-f6f46d588bd1,rv-s4,Employers may not want to share this information or have this openly provided until someone explicitly asks for it.,Dylan,orange,0,0,2026-02-26 14:41:53.472887,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+b1c2d3e4-f5a6-7890-abcd-200000000015,orch11-ad-1,"Disagree. If I come back with a new question, being reminded of the old topic is annoying, not helpful.",Taylor,purple,0,0,2026-02-23 05:28:06.681765,t,
+b1c2d3e4-f5a6-7890-abcd-200000000014,orch11-s3,Explain what was lost. Users deserve to know why Bryte doesn't remember. Transparency builds trust.,Morgan,pink,0,0,2026-02-23 05:28:06.581777,t,
+f3952486-c43c-4e78-bf1f-d3e5762668e0,orch-s1,"We should start with 'Always Clarify' in Phase 1 to avoid wrong routing, then graduate to best-guess once we have enough usage data.",Alex,yellow,2,3,2026-02-21 14:22:03.964775,t,
+2a938ff9-f8e8-4532-8cbe-403674409728,orch-s1,Best-guess with confirmation feels more natural. Users don't want to answer extra questions.,Jordan,blue,3,3,2026-02-21 14:22:04.090151,t,
+a61ed4b9-55cd-4645-9675-208891a9cb6d,orch-ad-1,70% seems too high. Maybe 60% is enough if we have a good confirmation step.,Sam,green,0,2,2026-02-21 14:22:04.134656,t,
+6d37ca8a-58a8-4f1e-95bf-c5739d4df3cf,cf-s1,"Agreed with Dylan that we would need a brief acknowledgment if the user in the middle of a heavy task. If the task was completed (already the agent answered the questions & no further action needed at the moment), then silent switch would work the best.",Sohee Kang,green,0,0,2026-02-21 14:25:39.380535,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+3ab95995-1969-4c4d-8156-f476cbdfc2bc,cc-s2,"Personally I prefer template C since personally it looks cleanest. However, I don't have strong preference with the options. Rather I have some preference with the formatting.
+
+I wonder if we can bold / separate items agent is confirming. ""123 Main St, Anytown, CA 90210"" is bolded, or 
+
+""New address: 123 Main St, Anytown, CA 90210"" in a separate line.",Sohee Kang,yellow,0,0,2026-02-21 14:45:01.720843,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+2a065b57-5937-4443-8e10-19f4a6d269ff,cc-ad-3,"I think we can consider couple of styles - 
+1) When the confirmation content is pretty short
+2) When the conformation content is somewhat long
+
+for #1, I think whatever template would work, but for #2, I think having clear ""Introductory clause/phrase"" would work better. 
+
+For example, 
+""Here's what I'll do:
+Step 1. XXXX
+Step 2. YYYY
+Step 3. ZZZZ""",Sohee Kang,yellow,0,0,2026-02-21 14:53:08.921473,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+7b7fd2c8-a200-45cf-9bbb-62579825a330,cc-ad-3,"If we must have one template for some reasons, then I would like to vote for an option with the ""introductory clause:"", but this might not work the best for short confirmation. (For a quick confirmation, using ""I'm about to~"" / ""Just to confirm, ~"" template sounds clearer than template C (Here's what I'll do)",Sohee Kang,yellow,0,0,2026-02-21 14:53:15.504345,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+c8714955-c727-4964-b289-9160a073e9c4,rv-sm-1-dp1,"It asks for a certain values only (Balance, Payday, Manager, etc.)",Sohee Kang,yellow,0,0,2026-02-21 14:59:00.361704,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+8346d6e9-3ca2-48b4-97ae-2b506c4e6d5b,rv-sm-1-dp2,It explains multiple-step process or policies,Sohee Kang,yellow,0,0,2026-02-21 14:59:02.363508,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+0d3e0698-298d-43cb-a371-d039611670a4,orch-ad-1,70% value is quite hard to imagine. Can we take a look at an example of a query that results 70% confidence?,Sohee Kang,yellow,0,0,2026-02-21 15:00:20.180328,f,846899f8-8fc8-474d-8d65-2377e4bbe4d4
+51af1a49-f6cf-4339-98b9-4b6b688a1437,pr-s1,Progressive updates is a must for anything over 5 seconds. Users hate staring at a spinner.,Jordan,orange,2,2,2026-02-23 04:55:30.469765,t,
+0ca3adcd-defd-4d6c-aea8-1e2063e35f3b,pr-s1,Simple wait message is fine for Phase 1. Progressive updates need backend work that can come later.,Taylor,blue,4,1,2026-02-23 04:55:30.523729,t,
+6bd0af1f-7e04-4558-9e91-cc3bc4d890f6,pr-ad-1,3 seconds is the right threshold. Research shows users start losing confidence after that.,Sam,yellow,2,3,2026-02-23 04:55:30.568309,t,
+b1c2d3e4-f5a6-7890-abcd-200000000023,orch12-s2,Invisible switch is the way to go. The user doesn't care about our architecture — they just want answers.,Alex,yellow,0,0,2026-02-23 05:28:07.240431,t,
+b1c2d3e4-f5a6-7890-abcd-200000000006,orch10-ad-2,"Agree. If the orchestrator failed twice, it's unlikely to get it right on the third try. Save the user's time.",Riley,orange,0,0,2026-02-23 05:28:05.681851,t,
+b1c2d3e4-f5a6-7890-abcd-200000000003,orch10-s2,Offer choices every time. A second wrong guess after a correction would be really frustrating.,Sam,green,0,0,2026-02-23 05:28:04.782205,t,
+b1c2d3e4-f5a6-7890-abcd-200000000016,orch11-ad-2,Disagree. Tell the user. 'Sessions reset overnight' is one sentence and sets the right expectations.,Riley,orange,0,0,2026-02-23 05:28:06.881968,t,
+b1c2d3e4-f5a6-7890-abcd-200000000002,orch10-s1,Silent redirect is fine for simple misroutes. Over-apologizing makes the system feel fragile.,Alex,yellow,1,0,2026-02-23 05:28:04.382283,t,
+b1c2d3e4-f5a6-7890-abcd-200000000011,orch11-s1,Proactive resume is the right call. Nobody wants to re-explain what they were doing 45 minutes ago.,Jordan,blue,0,0,2026-02-23 05:28:05.881723,t,
+b1c2d3e4-f5a6-7890-abcd-200000000004,orch10-s3,"After 2 misroutes, just offer the human. Three strikes is too many — the user is already annoyed.",Morgan,pink,0,0,2026-02-23 05:28:05.182112,t,
+60614dce-f0f7-4527-a59f-d325d3c6df1b,orch5-s2,We can have retry option for user,Rahul Garg,yellow,0,0,2026-02-24 07:47:01.784222,f,7d14d924-0983-42ff-8df9-9687267d3df4
+b1c2d3e4-f5a6-7890-abcd-200000000022,orch12-s1,Subtle adaptation is fine. You wouldn't talk to someone about bereavement the same way you talk about payroll. That's not inconsistency — it's empathy.,Sam,green,1,0,2026-02-23 05:28:07.198243,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a501,emp-s1,"Empathize & Offer Choice is better. After 3 failed attempts, the user deserves a human option.",Morgan,yellow,0,0,2026-02-21 04:41:17.217462,t,
+b1c2d3e4-f5a6-7890-abcd-200000000012,orch11-s1,Subtle reminder is better. Don't assume — maybe they came back with a totally different question.,Alex,yellow,1,0,2026-02-23 05:28:06.181851,t,
+b1c2d3e4-f5a6-7890-abcd-200000000024,orch12-s3,'Pull up the form' is perfect framing. It signals a shift without sounding like a call center.,Morgan,pink,0,0,2026-02-23 05:28:07.2825,t,
+b1c2d3e4-f5a6-7890-abcd-200000000005,orch10-ad-1,Disagree. A quick redirect without apology feels more competent. Constant apologies make Bryte seem unreliable.,Taylor,purple,0,0,2026-02-23 05:28:05.481946,t,
+b1c2d3e4-f5a6-7890-abcd-200000000013,orch11-s2,"For financial data like direct deposit, always clear the form. Security over convenience.",Sam,green,0,0,2026-02-23 05:28:06.381864,t,
+f5a6b7c8-d9e0-1234-ef01-600000000001,re-s1,Offering a default from history is so much smoother. Nobody wants to type '8:00 AM' when the bot already knows.,Jordan,blue,0,0,2026-02-23 18:26:58.436149,t,
+d3e4f5a6-b7c8-9012-cdef-400000000001,orch2-sm-1,"The bereavement → timesheet one is obvious — you NEED to say 'for your leave days.' Without it, the user doesn't know which days you're talking about.",Taylor,pink,0,0,2026-02-23 05:28:07.873791,t,
+e4f5a6b7-c8d9-0123-ef01-500000000014,pr-s3,Be upfront about issues. Users hate finding out something is broken after they've already waited.,Alex,pink,1,0,2026-02-23 05:28:08.402588,t,
+e4f5a6b7-c8d9-0123-ef01-500000000002,pr-s1,Simple wait message is fine for Phase 1. Progressive updates need backend work that can come later.,Taylor,blue,1,0,2026-02-23 05:28:08.231226,t,
+c2d3e4f5-a6b7-8901-bcde-300000000010,orch8-sm-2,"The 35% session abandonment after correction is a UX problem, not a routing problem. Don't try to fix it with better models.",Morgan,purple,1,0,2026-02-23 05:28:07.786049,t,
+d3e4f5a6-b7c8-9012-cdef-400000000002,orch2-sm-1,"Most of these are Never Repeat. If I ask about my schedule after clocking in, just tell me my schedule. Don't recap the clock-in.",Alex,green,1,0,2026-02-23 05:28:07.970495,t,
+c2d3e4f5-a6b7-8901-bcde-300000000002,orch8-sm-1,Confidence scores feel nice-to-have but they're actually essential — without them you can't tell if a correct route was a lucky guess or a strong match.,Jordan,purple,1,0,2026-02-23 05:28:07.451074,t,
+d3e4f5a6-b7c8-9012-cdef-400000000005,orch2-s6,"Always Minimal is simpler to ship in Phase 1. Less to document, less to test. We can add rules for the edge cases after we see real usage data.",Riley,green,1,0,2026-02-23 05:28:08.101452,t,
+d3e4f5a6-b7c8-9012-cdef-400000000003,orch2-sm-1,The FMLA multi-step one is the hardest. You need a bridge there because the user is tracking progress across three systems.,Morgan,yellow,2,0,2026-02-23 05:28:08.013621,t,
+8785a9b0-c45e-4ca2-9f74-6dc1655a039a,orch6-s1,Intent + last message for Phase 1. Full history is overkill and adds privacy risk.,Morgan,yellow,2,4,2026-02-24 07:47:17.347458,t,
+d3e4f5a6-b7c8-9012-cdef-400000000004,orch2-s6,Rule-Based is the safest starting point for Phase 1. We already know the three categories from the sorting exercise — just codify those rules and ship.,Jordan,blue,0,0,2026-02-23 05:28:08.058,t,
+ec0f82f3-690e-4c06-9d97-993c5d1065c4,drp-s6,"What happens in ChatGPT case :
+
+Closing the browser tab →Does not end the session.
+
+Period of inactivity (e.g., 30+ minutes) →Does not automatically delete or reset your conversation.
+
+Logging out →Ends your authenticated login session,but conversations remain stored in your account.
+
+Starting a “New Chat” →This creates a new conversation context (fresh thread).The model no longer sees prior messages unless you manually reference them.",Rahul Garg,pink,0,0,2026-02-24 02:52:07.913009,f,7d14d924-0983-42ff-8df9-9687267d3df4
+c2d3e4f5-a6b7-8901-bcde-300000000008,orch8-ad-2,"Agree, but only if there's a rollback mechanism. Auto-adjust with a safety net is the way to go.",Taylor,pink,1,0,2026-02-23 05:28:07.702491,t,
+c2d3e4f5-a6b7-8901-bcde-300000000004,orch8-s1,Adding keyword rules is tempting but it'll become unmaintainable. Fix the intent model instead — that's the long-term play.,Morgan,yellow,0,0,2026-02-23 05:28:07.534457,t,
+e4f5a6b7-c8d9-0123-ef01-500000000016,pr-sm-2,The emergency patch scenario is the hardest — we need a playbook for mid-conversation interruptions.,Riley,purple,0,0,2026-02-23 05:28:08.4881,t,
+c2d3e4f5-a6b7-8901-bcde-300000000003,orch8-sm-1,"Be careful with retry events and clarification prompts — if we log user text, we might capture sensitive HR questions. Need a PII policy first.",Riley,orange,2,0,2026-02-23 05:28:07.492723,t,
+c2d3e4f5-a6b7-8901-bcde-300000000011,orch8-sm-2,Some of these cards could go in multiple buckets — the PTO misroute is both a misroute to fix AND training data for the model.,Sam,green,2,0,2026-02-23 05:28:07.827826,t,
+c2d3e4f5-a6b7-8901-bcde-300000000006,orch8-s1,"Lowering the threshold is the fastest win. We can retrain the model later, but right now we need fewer wrong answers.",Sam,green,2,0,2026-02-23 05:28:07.618849,t,
+c2d3e4f5-a6b7-8901-bcde-300000000001,orch8-sm-1,"Routing Decision, Fallback Trigger, and Escalation to Human are the three you absolutely cannot ship without. Everything else is optimization.",Alex,blue,0,0,2026-02-23 05:28:07.409072,t,
+c2d3e4f5-a6b7-8901-bcde-300000000009,orch8-sm-2,The 'flexible spending' vs 'FSA' gap is a clear training data issue. That card goes straight to 'Train Intent Models.',Alex,blue,0,0,2026-02-23 05:28:07.744367,t,
+c2d3e4f5-a6b7-8901-bcde-300000000005,orch8-s1,"The 8% single-attempt escalation stat is alarming. Even if routing is perfect, users need a reason to stay after a mistake.",Jordan,blue,1,0,2026-02-23 05:28:07.576464,t,
+e4f5a6b7-c8d9-0123-ef01-500000000015,pr-ad-2,Definitely stay partially available. A blanket 'unavailable' message when 90% of features work is wasteful.,Sam,yellow,0,0,2026-02-23 05:28:08.445285,t,
+e4f5a6b7-c8d9-0123-ef01-500000000013,pr-s3,Try silently first — no need to alarm users if the request might actually work.,Taylor,blue,0,0,2026-02-23 05:28:08.359909,t,
+e4f5a6b7-c8d9-0123-ef01-500000000011,pr-s2,Maintenance window details are a must. 'Try again later' with no timeframe is a terrible experience.,Jordan,orange,0,0,2026-02-23 05:28:08.274094,t,
+e4f5a6b7-c8d9-0123-ef01-500000000012,pr-s2,Generic unavailable is fine for Phase 1. We can add maintenance-awareness once we have the infrastructure.,Morgan,green,1,0,2026-02-23 05:28:08.317177,t,
+b631114b-f782-48c3-aafd-be0fa7e61c94,qg-s1,Lower cognitive load. Users can answer quickly; they don’t need to formulate compound responses.,Rahul Garg,green,0,0,2026-02-24 05:04:51.622328,f,7d14d924-0983-42ff-8df9-9687267d3df4
+c2d3e4f5-a6b7-8901-bcde-300000000007,orch8-ad-2,Automated threshold adjustments scare me. One bad week of data could tank routing for everyone. Keep a human in the loop.,Riley,orange,0,0,2026-02-23 05:28:07.660764,t,
+b1c2d3e4-f5a6-7890-abcd-200000000026,orch12-ad-2,"Agree. 'Let me transfer you' immediately makes it feel like a call center, not a smart assistant.",Riley,orange,0,0,2026-02-23 05:28:07.367237,t,
+6f428c59-83c8-40fa-a870-55541b447610,qg-s4,"For flows where a single task is accomplished after receiving multiple user inputs, recap provides a confirmation layer to user before final submission.",Rahul Garg,yellow,0,0,2026-02-24 05:27:56.869761,f,7d14d924-0983-42ff-8df9-9687267d3df4
+29be638d-6d0d-4c5d-88ae-e131c543d912,orch6-ad-1,"Acknowledge when it's natural, but don't force it. 'I see you were asking about dental' feels creepy.",Taylor,pink,2,0,2026-02-24 07:47:17.392159,t,
+a0ba723f-95df-4910-b076-68e9e4e731f8,qg-ref-1,I would prefer no-groupings for Phase-1 atleast.,Rahul Garg,purple,0,0,2026-02-24 05:07:21.841334,f,7d14d924-0983-42ff-8df9-9687267d3df4
+d88b5a1c-ce1c-4777-a85d-0bb474a5b0ca,cf-s1,"Silently switch topics — unless context continuity  requires a light bridge.
+
+User: “What’s the PTO policy?”
+Bryte: [answers]
+
+User: “What about sick leave?”
+Bryte: “In addition to PTO, employees receive 10 sick days per year.”",Rahul Garg,yellow,0,0,2026-02-24 05:32:01.743901,f,7d14d924-0983-42ff-8df9-9687267d3df4
+318365b9-3e88-4f18-b01e-7b49312d610f,orch6-ad-2,Disagree. Making someone re-enter their bank account number because we switched agents is terrible UX.,Jordan,blue,4,2,2026-02-24 07:47:17.436681,t,
+4223ee02-7a2b-4b12-965a-86c51b2cf8bc,cf-s2,"Bryte should declare when something cannot be completed if they choose to continue away. 
+""Let's get your direct deposit updated first. Once that's confirmed, we can look at the dental insurance coverage.""
+""I just want to go over dental coverage""
+""OK. I will cancel your direct deposit change...."" --> Should the user be able to stop change here?",Kadence,blue,0,0,2026-02-25 01:23:16.754629,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+b1c2d3e4-f5a6-7890-abcd-200000000021,orch12-s1,"Unified tone always. If Bryte suddenly sounds different after a topic switch, users will think something is broken.",Jordan,blue,0,0,2026-02-23 05:28:07.082079,t,
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a522,emp-ad-5,"Naming the emotion is risky. If Bryte says 'you seem frustrated' and the user isn't, it feels condescending.",Riley,orange,0,0,2026-02-21 04:41:20.616872,t,
+b1c2d3e4-f5a6-7890-abcd-200000000001,orch10-s1,"Apologize & redirect is the safest bet. If Bryte got it wrong, the user deserves a quick 'sorry' before the correct answer.",Jordan,blue,0,0,2026-02-23 05:28:04.081888,t,
+4c382224-bf0e-4e50-91b0-69e3ff8c0cf9,cc-ad-1,One note - If there was a way for us to check with a user for the first time they ask for an item to be updated that isn't sensitive their preference and store it I believe this would be optimal. Store an audit somewhere of them doing this.,Dylan,orange,0,0,2026-02-26 14:31:35.491614,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+13e696a3-b2a4-4a4f-bc48-d75a1fe7fcda,cc-ad-4,"Only for providing a correction, if a user says 'No' the agent should present options for what to do next -> Correct the data or do something else",Dylan,orange,0,0,2026-02-26 14:33:48.357302,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+9ee5dde2-d09d-4ed3-9734-2c50f8c40497,rv-sm-1-depends-rv-sm-1-c1,"Depending on the company, this can be as simple as remaining hours, or it may require the agent to clarify details about the balance (Projected vs actual, daily accruals)",Dylan,yellow,0,0,2026-02-26 14:38:32.261346,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+e9f362c7-e7bc-4916-9963-b28209bd150f,rv-ref-1,"Needs to be determined per agent and Ready's capabilities, much larger activity is needed and instead should be thought of holistically across an employee or manager day to day needs.",Dylan,orange,0,0,2026-02-26 14:43:16.670643,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+662264bd-559b-463e-b604-31324a69dd3b,rv-sm-3-depends-rv-sm-3-c5,I shouldn't know what the HR team is considering until they update our handbooks.,Dylan,yellow,0,0,2026-02-26 14:46:55.23186,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+4b82948d-0bba-4d61-9350-169650a08551,emp-sm-2-dp1,"Caps lock statements or blame, as well as sarcastic or antagonistic replies to the agent.",Dylan,yellow,0,0,2026-02-26 14:50:37.08046,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+3bdf06bd-d692-4bb1-bbcb-4edab2e5d6c8,drp-ref-1,"Most of the WFM agents should be safe to store only temporarily. They rarely use SSNs, bank numbers or other highly secure data",Kadence,blue,0,0,2026-03-02 23:20:59.105691,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+6c4efe24-b698-4792-9dc3-9fb79b49ee01,emp-sm-2-dp1,"Writing in all caps, stating that they have ""already"" had to do something, using words are mean or negative, ""This sucks, why can't you help me?, etc"", the use of exclamation points with a negative sentence",Kadence,yellow,0,0,2026-03-02 21:27:49.561093,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a535,stl-s3,"Better to err on the side of warmth. Even for a routine surgery, a small supportive phrase doesn't hurt.",Morgan,yellow,1,0,2026-02-21 04:41:24.7168,t,
+2dd85e2d-d3da-4501-b35e-0ccbd83108d1,emp-s4,"I understand that we don't want to elevate concerns to human unless it's the last resort. We should have other ways to help solve before we suggest it. 
+""It sounds like I didn't understand you, try rewording your request, and we'll see if that helps""",Kadence,blue,0,0,2026-03-02 21:32:59.845069,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+bbc75a5a-1804-42eb-bf6a-f9745192be8b,qg-s3,"I was working on an agent where the user needs to list an employee by name. ""Susie Jones is sick today"" It felt reassuring to have the agent verify: ""Susanne Jones, has a cashier shift today at 8am - is that the correct person?""
+It extracted, provided more context and also verified.",Kadence,pink,0,0,2026-02-25 00:39:47.295046,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+6ffc8568-2edd-4c3a-84b1-5851a4becb8e,emp-ad-2,"Subtle phrases are tricky, just because a user says 'fine', doesn't mean they are angry",Kadence,purple,0,0,2026-03-02 21:34:27.737224,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4a520,emp-s4,Keyword-only detection misses at least half of frustrated users. We need repetition tracking from day one.,Sam,purple,1,0,2026-02-21 04:41:19.816864,t,
+9eafb1d0-7ec6-4c9f-b0c7-da4c204be845,qg-ref-1,"For R105, we identify a small set of question for POC? Like Address, Name?",Keng Qui Chia,yellow,0,0,2026-03-02 18:58:10.306945,f,b77fea42-41b5-4493-a67a-118916cbffc6
+d3e4f5a6-b7c8-9012-cdef-400000000006,orch2-s6,I worry Always Minimal will backfire for leave-related transitions in Phase 1. 'Your direct deposit will continue as-is' without mentioning the leave sounds like a non-answer.,Sam,pink,2,0,2026-02-23 05:28:08.145444,t,
+258ca00d-17ae-4cd6-b7e6-56cb01bb79c4,cf-ref-1,"If the agent asks for confirmation (Approve this PTO? Y/N), but the user pivots before confirming, then Bryte should re-ask for confirmation. ""Before we move on, can you confirm [repeat question]?""",Kadence,blue,0,0,2026-02-25 01:17:46.246786,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+649c5016-0b46-4e98-bde8-ecaca9c9ad2d,emp-sm-2-dp2,"negative terms are used, but with less capslock, and exclamations.",Kadence,yellow,0,0,2026-03-02 21:30:01.549821,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+1b5b252f-0a2b-4328-8ec2-7f287a738f50,qg-s2,Extract all & confirm is the safest approach. Users should see what was captured.,Alex,pink,0,0,2026-03-02 19:05:08.703621,t,
+cbceb75b-0620-4634-abbc-812d794c2293,drp-s6,"ChatGPT, will close the session if I leave it inactive for too long, but I can always find it again and pick back up where I left off. This is ideal.",Kadence,yellow,0,0,2026-03-02 23:22:55.918194,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+9c4a44c0-6256-494b-b345-dfdc5dbe7c3a,qg-s4,"With conversational interfaces, the input the user provides eventually scrolls off the top of the screen, VS a traditional UI that has the completed input fields in front of you - the only way for the user to verify all of the information they provided was correct is with an Agent recap, or they have to scroll back up to look- a poor UX experience.",Kadence,blue,0,0,2026-02-25 00:46:11.941677,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+ddf00d36-7b1b-4181-8ae9-3e2dfa8ddfeb,qg-s4,A wizard that collects input along several steps always shows a summary at the end. A recap is a similar experience and will provide that same level of trust that everything was captured correctly.,Kadence,blue,0,0,2026-02-25 00:46:28.710007,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+8b25eb09-478b-4b25-a671-03a71cdbc1f4,orch11-s1,Mostly User itself would type what they intend to do next,Rahul Garg,purple,0,0,2026-02-26 14:32:47.268064,f,7d14d924-0983-42ff-8df9-9687267d3df4
+e4f5a6b7-c8d9-0123-ef01-500000000001,pr-s1,Progressive updates is a must for anything over 5 seconds. Users hate staring at a spinner.,Jordan,orange,0,0,2026-02-23 05:28:08.188301,t,
+22754cef-5558-4e3a-9019-17eaed08a4c8,rv-sm-1-dp1,"An item that has a single, direct answer can be provided.",Dylan,yellow,0,0,2026-02-26 14:37:12.156867,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+5ebe9738-43dc-4b46-be61-1dd38a82b1d8,rv-s2,W-4s do not have set deadlines. Employees can submit a new withholding form whenever needed.,Dylan,orange,0,0,2026-02-26 14:40:41.660968,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+01a80ab8-e958-408c-af35-b968e39e0dd3,qg-s2,"I agree with Dylan. It should be conditional acknowledgement.
+acknowledge when input is high-risk like payroll related or the flow is conditional based on response.
+Skip it when input is simple and low risk like name.",Rahul Garg,blue,0,0,2026-02-24 05:12:17.416883,f,7d14d924-0983-42ff-8df9-9687267d3df4
+0b4db9ec-41ca-4f20-b21d-27cbcfbb94c0,cf-ref-1,"1. Incomplete Multi-Step Flow
+2. payroll changes
+3. Access related changes by MSS
+4. Data Collection That Requires Completion for Validity. Eg, Your expense report is missing receipt uploads. Should we finish that first?
+
+PS: if a  user pivoted before completion of a task, we can ask for confirmation.",Rahul Garg,green,0,0,2026-02-24 05:43:38.2857,f,7d14d924-0983-42ff-8df9-9687267d3df4
+d95fe88b-25f3-40e1-8ba8-b68323f34bdb,cc-ad-3,A single universal template may sound too robotic at times.,Rahul Garg,green,0,0,2026-02-24 06:03:19.405601,f,7d14d924-0983-42ff-8df9-9687267d3df4
+6f62b893-8fdd-4a01-a646-806852682a89,cc-ad-1,"Sensitive information update like payroll, benefits related should be double checked instead of blanket approach.",Rahul Garg,yellow,0,0,2026-02-24 06:08:49.302006,f,7d14d924-0983-42ff-8df9-9687267d3df4
+6e745185-7edf-43f0-9f29-f0128d95961f,rv-sm-3-depends-rv-sm-3-c1,"Give me just my job title, don't need any other info and would add stress.",Dylan,yellow,0,0,2026-02-26 14:46:13.201885,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+a0c55d01-5566-4a49-bf0b-0183e8290767,orch1-s1,"Hybrid gives us the best of both worlds. Keywords for the easy stuff, NLP for the rest.",Jordan,blue,2,0,2026-02-23 05:28:20.441615,t,
+8c54db8c-7995-4b6b-b691-32534f16a4ef,orch1-s2,"We should start with 'Always Clarify' in Phase 1 to avoid wrong routing, then graduate to best-guess once we have enough usage data.",Alex,green,0,3,2026-02-23 05:28:20.48154,t,
+3daae8af-df16-45b3-9989-cb9e0f7fb493,orch1-s3,Brief decline + redirect feels more natural than dumping a full capability list.,Taylor,pink,0,2,2026-02-23 05:28:20.52145,t,
+c17071d8-0931-45e0-a45c-cea280a24d27,cc-ad-2,"No — Bryte should not silently default to “no action.”
+It should not proceed, but it should clarify explicitly.",Rahul Garg,yellow,0,0,2026-02-24 06:59:07.471223,f,7d14d924-0983-42ff-8df9-9687267d3df4
+79138d70-bc9d-4ea5-ab13-41be3d14e914,rv-sm-2,"For phase 1 onwards, I would vote for Add Context but not for phase-1",Rahul Garg,yellow,0,0,2026-02-24 07:15:01.383907,f,7d14d924-0983-42ff-8df9-9687267d3df4
+43a3675f-b7cf-4978-b764-7d8c2ec30dee,ee-s1,"We have to be careful with this, and not increase the support calls unnecessarily.",Rahul Garg,yellow,0,0,2026-02-24 07:24:07.212102,f,7d14d924-0983-42ff-8df9-9687267d3df4
+34464c62-1cb7-427d-9346-9ab36f0ecf86,orch6-s1,Last 10-15 messages,Rahul Garg,green,0,0,2026-02-24 07:48:10.063903,f,7d14d924-0983-42ff-8df9-9687267d3df4
+0e2e8973-ec0c-42c3-9c40-035933fc2393,qg-s1,"I agree, grouping related fields reduces cognitive load and also makes the conversation feel more natural. Example: ""What is the employee's full name?"" Feels more natural than ""What is their first name? What is their last name?""
+
+Strictly asking one at a time also leads to the feeling of the conversation being longer, and feeling more time consuming/harder, even though it's collecting the same amount of information.",Kadence,blue,0,0,2026-02-25 00:30:07.700432,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+b1c2d3e4-f5a6-7890-abcd-200000000025,orch12-ad-1,Disagree. Being slightly warmer for sensitive topics isn't inconsistency — it's good UX. Robotic consistency is worse than contextual tone.,Taylor,purple,0,0,2026-02-23 05:28:07.324514,t,
+a93bcb1a-6431-45af-b0b1-f447fbd062bc,rv-sm-3-depends-rv-sm-3-c4,No need for metrics about a team when I ask for 'who to contact'. Only helpful information about how to contact them and when.,Dylan,yellow,0,0,2026-02-26 14:46:33.90817,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+a89e277c-1cc6-46f8-bf59-e8393c21378e,emp-sm-2-dp2,n/a frustration should be handled similarly for all types.,Dylan,yellow,0,0,2026-02-26 14:50:36.620847,f,4ba3168f-2993-4844-82c8-63804cb35b1c
+93dac124-9ed0-4f27-88f8-63c4b17cb78b,drp-sm-1,"There are things which can be tagged to either ""Store temporarily"" or ""Pass to System Record"". However, keeping long term experience in mind, it is feasible to have them in system record and then fetch from it for later conversations, rather than asking user again.",Rahul Garg,yellow,0,0,2026-02-23 08:15:53.85052,f,7d14d924-0983-42ff-8df9-9687267d3df4
+83984ba5-0fea-4c83-aa69-ccf188d8f5d6,drp-ad-1,"For better performance and reduced latency, there are non-PII data points which can be stored locally.",Rahul Garg,yellow,0,0,2026-02-23 08:43:12.963958,f,7d14d924-0983-42ff-8df9-9687267d3df4
+d27b7f3c-a7e6-48b0-87ca-b8761be93ed6,stl-ad-1,Given that sensitive topics are only in negative way.,Rahul Garg,yellow,0,0,2026-02-26 14:59:10.453807,f,7d14d924-0983-42ff-8df9-9687267d3df4
+c8f0d4b4-967e-4f22-a127-23ea368efeac,drp-ref-1,"Bryte AI should never store or retain personally identifiable information (PII) or protected health information (PHI). This means Bryte should not store data such as Social Security numbers, home addresses, dates of birth, personal contact details, government IDs, bank account information, medical conditions, insurance details, or any health-related records. 
+
+Bryte should also never retain sensitive payroll or financial data beyond what is required for immediate task completion",Rahul Garg,yellow,0,0,2026-02-23 08:50:34.176893,f,7d14d924-0983-42ff-8df9-9687267d3df4
+a205be3e-d306-4a69-a411-0c262571b105,drp-s3,"If the user asks the next day, ""which day did I request PTO for?"" -> the tool needs to be able to fetch that answer, whether it's from stored data, or a new call, I'm not sure it matters",Kadence,blue,0,0,2026-03-02 23:25:38.916626,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+7af5aec1-ff8a-4ba1-818e-b8d3ed1c0fe7,drp-s4,"It should be transparent, but also explain the policy",Kadence,blue,0,0,2026-03-02 23:26:40.69295,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+ea925780-a8db-4520-bd06-17a7bd41e120,ee-s1,"Agree with Jordan that we need to be proactive at extreme measure like 8 messages, but we need to define at what point that needs to happen.",Kadence,blue,0,0,2026-03-02 23:28:48.474843,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+336b3cd4-9690-457e-9268-46c6914b6513,ee-sm-1-dp1,"User is in distress, there's a legal concern, or with sensative HR situations, like being laid off or harassment claims - but it would be nice to still collect some data up front before passing them off to a human",Kadence,yellow,0,0,2026-03-02 23:32:07.250705,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+9934c068-1392-4c28-b2c1-715365c71e45,ee-s3,"I think the options make sense, but one of the options should be to immediately connect with a human",Kadence,purple,0,0,2026-03-02 23:33:14.664894,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+2c0380c9-f00e-4f5c-8119-095d4991ef90,pr-sm-2-dp1,It's a full on outage,Kadence,yellow,0,0,2026-03-02 23:45:57.787372,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+070518a3-36c3-4a76-a2bb-7ec162d0ea37,pr-s2,Can we still give them a manual path to complete the activity on their own?,Kadence,blue,0,0,2026-03-02 23:47:28.471253,f,6742ed53-e1b3-4e5f-a670-1b615312cb6f
+42b63208-4bf2-421d-be2b-107fc3d3931f,cf-ad-1,"Agree. If the user clearly moved on, asking 'are you done?' feels patronizing.",Alex,blue,3,2,2026-02-19 15:51:03.767956,t,
+3673b560-08ed-4b97-a06c-af45befac88b,cf-s1,We should test both approaches with users. Maybe A/B test silent vs brief acknowledge?,Mike,blue,3,1,2026-03-03 15:04:08.112835,t,
+d9af313c-aff6-49f0-8032-2498882220ee,cf-s1,I think a brief acknowledgment like 'Got it' works best for simple queries. Silent switching feels too robotic.,Sarah,yellow,1,2,2026-03-03 15:04:08.16084,t,
+a1b2c3d4-e5f6-7890-abcd-ef0123456789,cc-s1,Summary + explicit confirm is a must for anything that submits data. Users need to see what they're approving.,Morgan,yellow,0,0,2026-03-03 19:03:41.774136,t,
+b2c3d4e5-f6a7-8901-bcde-f01234567890,cc-s1,Yes/No buttons would be much faster than waiting for typed responses. Less room for ambiguity too.,Jordan,blue,1,0,2026-03-03 19:03:42.074549,t,
+e5f6a7b8-c9d0-1234-efab-234567890123,cc-ad-1,Agree for Phase 1. Better safe than sorry — we can relax this for low-risk actions later.,Sarah,purple,0,0,2026-03-03 19:03:42.574129,t,
+f6a7b8c9-d0e1-2345-fabc-345678901234,cc-ad-2,Disagree. Re-asking once is better than canceling. 'Maybe' isn't a 'no' — it's a 'help me decide.',Mike,blue,1,0,2026-03-03 19:03:42.973126,t,
+3f6f14c9-d4ac-44f2-9ce3-c93585ddc110,cf-ref-1,"Any Data updates such as course, Timesheet, clock etc. Need Explicit Topic Resolution.",Ranjeet Kumar,purple,0,0,2026-03-03 10:37:09.591341,f,53a3ecbf-729c-467d-a87f-ae78957986ce
+a7b8c9d0-e1f2-3456-abcd-456789012345,drp-ref-1,The I-9 agent definitely touches SSNs and the direct deposit agent handles bank info — both should be on the 'never store' list. Bryte should hand off to the secure portal immediately.,Riley,yellow,0,0,2026-02-20 18:55:47.475892,t,
