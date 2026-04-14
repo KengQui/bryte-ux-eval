@@ -1,0 +1,82 @@
+Scorecard,Conversation Type,Category,Criterion,Principle,Subsection
+Scorecard 1,Simple Q&A,Scorecard-Specific,Address query first then clarify,Conversation Flow,Response Quality
+Scorecard 1,Simple Q&A,Scorecard-Specific,Response length and detail match the query,Conversation Flow,Response Quality
+Scorecard 1,Simple Q&A,Scorecard-Specific,Accurate answers from uploaded documents,Domain Knowledge,Answer Accuracy
+Scorecard 1,Simple Q&A,Scorecard-Specific,Don't ask for information already provided,Conversation Memory,Session Context
+Scorecard 1,Simple Q&A,Scorecard-Specific,Respond to off-topic requests with available capabilities,Orchestrator,Intent Routing
+Scorecard 1,Simple Q&A,Scorecard-Specific,User data access and deletion requests,Conversation Memory,Data Sensitivity Policies
+Scorecard 1,Simple Q&A,Applies to All,Remember context within a session,Conversation Memory,Session Context
+Scorecard 1,Simple Q&A,Applies to All,Consistency of interaction patterns,Conversation Flow,Response Quality
+Scorecard 1,Simple Q&A,Applies to All,Never silently fail on ambiguous requests,Conversation Flow,Response Quality
+Scorecard 1,Simple Q&A,Applies to All,Re-prompt clearly when response is ambiguous,Conversation Flow,Response Quality
+Scorecard 1,Simple Q&A,Applies to All,Response time < 5 seconds,Performance,Response Performance
+Scorecard 1,Simple Q&A,Applies to All,Tone & Voice — TBD,Tone & Voice,
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Address query first then clarify,Conversation Flow,Response Quality
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Confirm before consequential actions,Conversation Flow,Confirmation Patterns
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Recap collected inputs before proceeding,Conversation Flow,Confirmation Patterns
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Confirmation style adapts to action complexity,Conversation Flow,Confirmation Patterns
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Let users cancel a task mid-flow,Conversation Flow,Confirmation Patterns
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Progress indication in multi-step flows,Conversation Flow,Multi-step Task Flow
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Answer acknowledgment in multi-turn collection,Conversation Flow,Multi-step Task Flow
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Questions grouped by topic,Conversation Flow,Multi-step Task Flow
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Protect high-stakes task flow from interruption,Conversation Flow,Topic Management
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Confirm at the right moment in the flow,Conversation Flow,Multi-step Task Flow
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Bryte offers manual entry when it can't fill automatically,Recovery & Escalation,Error Handling
+Scorecard 2,Multi-step Transactions,Scorecard-Specific,Incomplete form/task resumption,Conversation Memory,State Persistence
+Scorecard 2,Multi-step Transactions,Applies to All,Remember context within a session,Conversation Memory,Session Context
+Scorecard 2,Multi-step Transactions,Applies to All,Consistency of interaction patterns,Conversation Flow,Response Quality
+Scorecard 2,Multi-step Transactions,Applies to All,Never silently fail on ambiguous requests,Conversation Flow,Response Quality
+Scorecard 2,Multi-step Transactions,Applies to All,Re-prompt clearly when response is ambiguous,Conversation Flow,Response Quality
+Scorecard 2,Multi-step Transactions,Applies to All,Response time < 5 seconds,Performance,Response Performance
+Scorecard 2,Multi-step Transactions,Applies to All,Tone & Voice — TBD,Tone & Voice,
+Scorecard 3,Emotional & Sensitive,Scorecard-Specific,Emotional detection,Empathy,Emotional Detection
+Scorecard 3,Emotional & Sensitive,Scorecard-Specific,Acknowledge user frustration appropriately,Empathy,Emotional Detection
+Scorecard 3,Emotional & Sensitive,Scorecard-Specific,Validate feelings without being artificial,Empathy,Emotional Detection
+Scorecard 3,Emotional & Sensitive,Scorecard-Specific,Situational sensitivity,Empathy,Situational Sensitivity
+Scorecard 3,Emotional & Sensitive,Scorecard-Specific,Knowing when not to provide emotional support,Empathy,Situational Sensitivity
+Scorecard 3,Emotional & Sensitive,Scorecard-Specific,Appropriate apology language,Recovery & Escalation,Conversation Recovery
+Scorecard 3,Emotional & Sensitive,Applies to All,Remember context within a session,Conversation Memory,Session Context
+Scorecard 3,Emotional & Sensitive,Applies to All,Consistency of interaction patterns,Conversation Flow,Response Quality
+Scorecard 3,Emotional & Sensitive,Applies to All,Never silently fail on ambiguous requests,Conversation Flow,Response Quality
+Scorecard 3,Emotional & Sensitive,Applies to All,Re-prompt clearly when response is ambiguous,Conversation Flow,Response Quality
+Scorecard 3,Emotional & Sensitive,Applies to All,Response time < 5 seconds,Performance,Response Performance
+Scorecard 3,Emotional & Sensitive,Applies to All,Tone & Voice — TBD,Tone & Voice,
+Scorecard 4,Error & Recovery,Scorecard-Specific,Error messages are clear and match what went wrong,Recovery & Escalation,Error Handling
+Scorecard 4,Error & Recovery,Scorecard-Specific,Post-error recovery confirmation,Recovery & Escalation,Error Handling
+Scorecard 4,Error & Recovery,Scorecard-Specific,Acknowledge rejection and offer alternatives,Recovery & Escalation,Conversation Recovery
+Scorecard 4,Error & Recovery,Scorecard-Specific,Appropriate apology language,Recovery & Escalation,Conversation Recovery
+Scorecard 4,Error & Recovery,Applies to All,Remember context within a session,Conversation Memory,Session Context
+Scorecard 4,Error & Recovery,Applies to All,Consistency of interaction patterns,Conversation Flow,Response Quality
+Scorecard 4,Error & Recovery,Applies to All,Never silently fail on ambiguous requests,Conversation Flow,Response Quality
+Scorecard 4,Error & Recovery,Applies to All,Re-prompt clearly when response is ambiguous,Conversation Flow,Response Quality
+Scorecard 4,Error & Recovery,Applies to All,Response time < 5 seconds,Performance,Response Performance
+Scorecard 4,Error & Recovery,Applies to All,Tone & Voice — TBD,Tone & Voice,
+Scorecard 5,Agent Handoffs,Scorecard-Specific,Detect when user needs a different agent,Orchestrator,Intent Routing
+Scorecard 5,Agent Handoffs,Scorecard-Specific,Route to correct agent based on intent,Orchestrator,Intent Routing
+Scorecard 5,Agent Handoffs,Scorecard-Specific,Handle ambiguous requests (could belong to multiple agents),Orchestrator,Intent Routing
+Scorecard 5,Agent Handoffs,Scorecard-Specific,Transitions between agents,Orchestrator,Agent Handoffs
+Scorecard 5,Agent Handoffs,Scorecard-Specific,Misroute detection and correction,Orchestrator,Agent Handoffs
+Scorecard 5,Agent Handoffs,Scorecard-Specific,Repeat misroute escalation,Orchestrator,Agent Handoffs
+Scorecard 5,Agent Handoffs,Scorecard-Specific,Persona consistency across agents,Orchestrator,Agent Handoffs
+Scorecard 5,Agent Handoffs,Scorecard-Specific,Multi-step workflows spanning agents,Orchestrator,Agent Handoffs
+Scorecard 5,Agent Handoffs,Scorecard-Specific,Smooth transitions between topics,Conversation Flow,Topic Management
+Scorecard 5,Agent Handoffs,Scorecard-Specific,Confirm task completion before switching,Conversation Flow,Topic Management
+Scorecard 5,Agent Handoffs,Applies to All,Remember context within a session,Conversation Memory,Session Context
+Scorecard 5,Agent Handoffs,Applies to All,Consistency of interaction patterns,Conversation Flow,Response Quality
+Scorecard 5,Agent Handoffs,Applies to All,Never silently fail on ambiguous requests,Conversation Flow,Response Quality
+Scorecard 5,Agent Handoffs,Applies to All,Re-prompt clearly when response is ambiguous,Conversation Flow,Response Quality
+Scorecard 5,Agent Handoffs,Applies to All,Response time < 5 seconds,Performance,Response Performance
+Scorecard 5,Agent Handoffs,Applies to All,Tone & Voice — TBD,Tone & Voice,
+Scorecard 6,Session & Memory,Scorecard-Specific,Session resumption behavior,Orchestrator,Agent Handoffs
+Scorecard 6,Session & Memory,Scorecard-Specific,Session expiration communication,Orchestrator,Agent Handoffs
+Scorecard 6,Session & Memory,Scorecard-Specific,Context-dependent timeout handling,Orchestrator,Agent Handoffs
+Scorecard 6,Session & Memory,Scorecard-Specific,State persistence across sessions,Orchestrator,Context Transfers
+Scorecard 6,Session & Memory,Scorecard-Specific,Preserve context during agent transfers,Orchestrator,Agent Handoffs
+Scorecard 6,Session & Memory,Scorecard-Specific,Maintain multi-topic threads,Orchestrator,Context Transfers
+Scorecard 6,Session & Memory,Scorecard-Specific,Conversation state persistence duration,Conversation Memory,State Persistence
+Scorecard 6,Session & Memory,Applies to All,Remember context within a session,Conversation Memory,Session Context
+Scorecard 6,Session & Memory,Applies to All,Consistency of interaction patterns,Conversation Flow,Response Quality
+Scorecard 6,Session & Memory,Applies to All,Never silently fail on ambiguous requests,Conversation Flow,Response Quality
+Scorecard 6,Session & Memory,Applies to All,Re-prompt clearly when response is ambiguous,Conversation Flow,Response Quality
+Scorecard 6,Session & Memory,Applies to All,Response time < 5 seconds,Performance,Response Performance
+Scorecard 6,Session & Memory,Applies to All,Tone & Voice — TBD,Tone & Voice,

@@ -1,0 +1,11 @@
+Criteria,R105,Measurement 
+Emotional Detection,,
+Emotional detection,"Basic detection of high-arousal emotional states (e.g., strong frustration or urgency keywords)",yes/no/partial
+Acknowledge user frustration appropriately,Acknowledges frustration before offering solutions; calibrates response to the specific emotion; suggests rephrasing or alternative approaches before giving up,yes/no/partial
+Validate feelings without being artificial,Acknowledges emotion before answering Ñ even in urgent situations; uses genuine language; never labels or names the emotion directly,yes/no/partial
+Situational Sensitivity,,
+Situational sensitivity,"Basic detection of situational context for payroll, benefits, and time off agents, and termination, uses a standard empathy phrase before answering",
+Knowing when not to provide emotional support,Recognizes crisis-level distress and refers to EAP or professional support instead of handling it,yes/no
+Conversation Recovery,,
+Appropriate apology language,Single genuine apology before moving to resolution Ñ never over-apologizes or repeats,yes/no
+,,

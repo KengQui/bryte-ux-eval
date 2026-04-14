@@ -1,0 +1,10 @@
+Address query first then clarify,Answer the question before asking follow-ups,, yes/no
+Response length and detail match the query,Short answers for simple queries (PTO balance = 1-2 sentences),, yes/no/partial
+Answer Accuracy,,,
+Accurate answers from uploaded documents,Extracts and returns correct data from provided documents,, yes/no
+Session Context,,,
+Don't ask for information already provided,Avoids re-asking within same turn sequence,, yes/no
+Intent Routing,,,
+Respond to off-topic requests with available capabilities,Rotates 3-4 standard responses listing what Bryte can help with; never dead-ends the user,, yes/no
+Data Sensitivity Policies,,,
+User data access and deletion requests,Transparently shows what session data is retained and explains the retention policy; directs users to HR/IT for formal deletion requests,,yes/no

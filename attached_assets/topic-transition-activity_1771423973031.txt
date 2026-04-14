@@ -1,0 +1,106 @@
+============================================================
+  Topic Transition Behavior
+  How Bryte handles switching between topics
+============================================================
+
+Category: Conversation Flow
+Team: Design & Product
+
+OVERVIEW
+----------------------------------------
+Defining how Bryte transitions between different topics is crucial for a smooth and natural employee experience. It impacts how conversational the chatbot feels and whether users perceive it as helpful or frustrating. The team needs to decide on a default approach and specific rules for when more explicit transitions are needed.
+
+KEY TALKING POINTS
+----------------------------------------
+  1. What will be Bryte's default topic transition behavior for simple, informational queries (e.g., silently switch, brief acknowledgment)?
+
+    Notes (2):
+      - "I think a brief acknowledgment like 'Got it' works best for simple queries. Silent switching feels too robotic." -- Sarah
+      - "We should test both approaches with users. Maybe A/B test silent vs brief acknowledge?" -- Mike
+
+  2. Identify specific scenarios where Bryte absolutely *must* explicitly ask if the previous topic is resolved before moving on, especially for sensitive or transactional tasks.
+
+    Notes (1):
+      - "Any payroll or benefits change MUST require explicit confirmation before switching topics. Too risky otherwise." -- Alex
+
+  3. How should Bryte handle situations where the user interrupts an ongoing conversation to ask about a completely different topic?
+
+    Notes (1):
+      - "We should save the context of the interrupted conversation and offer to resume it after answering the interruption." -- Mike
+
+SCENARIOS
+----------------------------------------
+  Basic Informational Shift
+  Context: User asks about PTO balance, then switches to working from home policy.
+
+  Dialogue:
+    User: What's my PTO balance?
+    Bryte: Your current PTO balance is 80 hours.
+    User: Okay, what's our policy on working from home?
+
+  Options:
+    [Phase 1] Abrupt / Silent Switch (0 votes)
+      Our working from home policy allows employees to...
+    [Phase 1] Brief Acknowledge (0 votes)
+      Got it. Now, about our working from home policy...
+
+  Transactional Task to New Inquiry
+  Context: User is updating direct deposit details, then asks about dental plan.
+
+  Dialogue:
+    User: I need to update my direct deposit details.
+    Bryte: Okay, I can help with that. Please confirm your new bank name and account number.
+    User: Also, what's covered under our dental plan?
+
+  Options:
+    [Phase 1] Confirm then Switch (0 votes)
+      Okay, let’s get your direct deposit updated first. Once that’s confirmed, we can look at the dental insurance coverage.
+      Note: Bryte decides the order for the user — it prioritizes the high-stakes task and moves on after.
+    [Goal] Explicit Resolution & Sequencing (0 votes)
+      I can certainly help update your direct deposit. Before we dive into dental insurance, should we fully complete this important direct deposit update, or is there a specific dental question I can answer quickly now?
+      Note: Bryte gives the user control — it highlights the importance of completing the task but lets the user decide how to proceed.
+
+  User Interrupts Multi-step Process
+  Context: Bryte is guiding medical benefits enrollment, user asks about paid holidays.
+
+  Dialogue:
+    Bryte: Alright, let’s complete your medical benefits enrollment. We’re on step 3: selecting your deductible. What level are you considering?
+    User: Hold on, how many paid holidays do we get?
+
+  Options:
+    [Phase 1] Brief Acknowledge & Return (0 votes)
+      We have 10 paid holidays per year. Now, returning to your medical benefits enrollment, what deductible level are you considering?
+    [Goal] Contextual Bridge & Intent Clarification (0 votes)
+      We have 10 paid holidays per year. Is there a reason you’re asking about holidays now, perhaps relating to your benefits choices, or should we pick up medical enrollment where we left off, at deductible selection?
+
+AGREE / DISAGREE STATEMENTS
+----------------------------------------
+  Statement: "Bryte should never ask permission to switch topics when the employee has already clearly moved on (e.g., "Is there anything else about PTO?"). This over-confirms and adds friction."
+  Context: Consider whether explicit confirmation adds value or slows down the conversation.
+  Agree (0): none
+  Disagree (0): none
+
+  Example Dialogue:
+    User: What's my PTO balance?
+    Bryte: Your current PTO balance is 80 hours.
+    User: Okay, what's our policy on working from home?
+    Bryte: Is there anything else about PTO I can clarify, or shall we move on to understanding the working from home policy? Our policy outlines...
+
+CHECKLIST
+----------------------------------------
+  Progress: 1/4
+  [x] Agree on a default topic transition style for low-stakes, informational queries.
+  [ ] Define triggers for explicit resolution confirmation (e.g., before write actions, during multi-step forms, for high-stakes topics).
+  [ ] Outline how 'context bridges' will be implemented at Goal state.
+  [ ] Establish a strategy for handling user-initiated topic shifts mid-process.
+
+RELATED CRITERIA
+----------------------------------------
+  - Smooth transitions between topics
+  - Address query first, then clarify
+  - Single-focus responses
+  - Remember context within a session
+
+============================================================
+  Exported on February 18, 2026 at 03:06 AM
+============================================================

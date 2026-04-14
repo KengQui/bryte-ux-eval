@@ -1,0 +1,193 @@
+Create a new page called “Agent Assessment” for an internal web app.
+
+This page is a management and tracking interface for structured agent behavior reviews.
+
+1. Page Structure
+
+The page should include:
+
+Top summary strip (dynamic, filter-aware)
+
+Filter section
+
+Card-based assessment list (default view)
+
+No bulk actions
+
+Default sorting: Last Updated (descending)
+
+2. Top Summary Strip (Dynamic)
+
+The summary strip must dynamically update based on applied filters.
+
+Display the following metrics:
+
+Total Assessments
+
+Draft
+
+In Progress
+
+Completed
+
+Important:
+
+These numbers must reflect the filtered dataset.
+
+If filters are applied (e.g., Release = R105), the summary should only reflect R105 assessments.
+
+If no filters are applied, show totals across all assessments.
+
+Optional:
+Display small contextual text like:
+“Showing results for: R105” when filters are active.
+
+Do NOT calculate completion percentage based on checklist checkboxes.
+
+3. Filters Section
+
+Include the following filters:
+
+Agent Name
+
+Keyword search
+
+Partial match
+
+Target Release
+
+Dropdown
+
+Dynamically populated
+
+Must allow future releases (e.g., R105, R106, R107, etc.)
+
+Multi-select allowed
+
+Reviewer Name
+
+Searchable dropdown
+
+Multi-select allowed
+
+Status
+
+Draft
+
+In Progress
+
+Completed
+
+Multi-select allowed
+
+Created Date
+
+Date range selector
+
+Last Updated
+
+Date range selector
+
+Filter behavior:
+
+Filters should update results dynamically.
+
+Summary strip must update accordingly.
+
+Include a “Clear Filters” action.
+
+4. Assessment Card View (Default Display)
+
+Display assessments as cards.
+
+Each card should include:
+
+Agent Name (prominent)
+
+Target Release
+
+Reviewer Name
+
+Status badge (Draft / In Progress / Completed)
+
+Created Date
+
+Last Updated Date
+
+Last Updated By (if different from creator)
+
+Cards should be clickable and lead to the individual assessment detail page.
+
+Sorting:
+
+Default: Last Updated (descending)
+
+Allow secondary sorting by:
+
+Created Date
+
+Agent Name
+
+Target Release
+
+Status
+
+5. Status Logic (Important)
+
+Status must NOT be inferred from checklist completion.
+
+Status is an explicit field with values:
+
+Draft
+
+In Progress
+
+Completed
+
+Checklist checkboxes reflect agent quality, not review progress.
+
+6. Data Tracking Requirements
+
+Each assessment record must store:
+
+Created By (full name)
+
+Created Date (timestamp)
+
+Last Updated By (full name)
+
+Last Updated Date (timestamp)
+
+Whenever any change is made to the assessment:
+
+Update Last Updated fields
+
+Preserve Created fields
+
+7. Empty States
+
+Handle two cases:
+
+No assessments exist:
+
+Show message
+
+Include CTA: “Create First Assessment”
+
+Filters return zero results:
+
+Show message
+
+Include CTA: “Clear Filters”
+
+Design style:
+
+Clean internal enterprise tool
+
+Minimal visual noise
+
+Consistent spacing
+
+Clear hierarchy between summary, filters, and cards
+
+Do not implement bulk edit or bulk delete functionality.

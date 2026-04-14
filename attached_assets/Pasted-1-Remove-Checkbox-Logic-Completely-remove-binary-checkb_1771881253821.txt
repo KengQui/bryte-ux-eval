@@ -1,0 +1,138 @@
+1. Remove Checkbox Logic
+
+Completely remove binary checkbox behavior.
+
+Do NOT use a single boolean like checked.
+
+Replace with explicit evaluation state.
+
+2. Update Data Model
+
+Each checklist item must store:
+
+{
+  "criterionId": "string",
+  "evaluationState": "not_reviewed" | "meets" | "does_not_meet",
+  "comment": "string (optional)"
+}
+
+Default state for all criteria:
+"not_reviewed"
+
+Do not infer state from absence of data.
+It must be explicit.
+
+3. UI – Replace Checkbox with Button-Style Radio Group
+
+Each criterion row must include a segmented control with 3 options:
+
+[ – Not Reviewed ]
+[ ✓ Meets ]
+[ ✕ Does Not Meet ]
+
+Design rules:
+
+Only one option selectable at a time
+
+Not Reviewed is default
+
+Use button-style radio group (not traditional stacked radios)
+
+Compact horizontal layout
+
+Clear color semantics:
+
+Neutral gray = Not Reviewed
+
+Green = Meets
+
+Red = Does Not Meet
+
+4. Left-Side State Icon Must Reflect Selection
+
+Each row must display a state icon on the far left:
+
+If evaluationState == "not_reviewed"
+→ show dotted circle (neutral)
+
+If evaluationState == "meets"
+→ show filled green checkmark
+
+If evaluationState == "does_not_meet"
+→ show red X icon
+
+This allows fast vertical scanning.
+
+5. Review Progress Calculation
+
+Define Review Progress as:
+
+Number of items where evaluationState != "not_reviewed"
+
+Display at:
+
+Top of checklist:
+Review Progress: X / Total Criteria Reviewed
+
+Per category header:
+X / Y Reviewed
+
+Do NOT compute progress based on “meets” only.
+
+6. Do NOT Use Strikethrough
+
+Even when Meets or Does Not Meet is selected:
+
+Keep text fully visible
+
+Do not reduce opacity
+
+Do not strike through text
+
+This is evaluation, not task completion.
+
+7. Preserve Update Indicator Logic
+
+If a criterion was updated after last review AND evaluationState == "not_reviewed":
+
+Show subtle update dot indicator.
+
+Remove update dot once user selects any evaluation state.
+
+8. Audit Behavior
+
+Whenever evaluationState changes:
+
+Update assessment.lastUpdatedAt
+
+Update assessment.lastUpdatedBy
+
+Do not modify createdAt or createdBy.
+
+9. UX Constraints
+
+The radio buttons must:
+
+Be keyboard accessible
+
+Support tab navigation
+
+Not shift layout height when selected
+
+Not reload page
+
+Keep spacing clean and consistent.
+
+10. Goal
+
+The checklist must clearly communicate:
+
+What has been reviewed
+
+What passed
+
+What failed
+
+What remains unreviewed
+
+There must be zero ambiguity between review progress and agent quality.

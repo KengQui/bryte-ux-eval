@@ -1,0 +1,233 @@
+============================================================
+  Question Grouping & Sequencing Strategy
+  How Bryte collects information one question at a time
+============================================================
+
+Category: Conversation Flow
+Team: Design & Product
+
+OVERVIEW
+----------------------------------------
+Phase 1 dictates that Bryte asks follow-up questions one at a time rather than batching them together. While the principle is straightforward, the implementation details are not — there are real decisions to make about question order, how to handle users who give more information than asked for, how to recover from bad answers, and how to signal that collection is complete.
+
+Without alignment here, we risk building inconsistent behavior across flows — one agent might re-ask questions the user already answered, another might skip confirmation entirely. Since part of our work also involves auditing existing agents against Phase 1 criteria, we need a shared definition of what "correct" Phase 1 behavior looks like so we have a clear standard to audit against.
+
+This session will produce concrete decisions that serve two purposes: guide new prompt development, and provide the benchmark for evaluating whether current agents pass Phase 1.
+
+KEY TALKING POINTS
+----------------------------------------
+  1. What is the exact conversational loop for one-at-a-time collection (e.g., Bryte asks, user answers, Bryte acknowledges, Bryte asks next)?
+
+    Notes:
+      -
+
+  2. What is the pre-determined, fixed sequence of questions for common Phase 1 flows (e.g., will PTO requests always ask 'start date' then 'end date' then 'reason')? Should this sequence ever adapt based on what the user has already said?
+
+    Notes:
+      -
+
+  3. When a user gives multiple answers in one message, which Phase 1 approach do we take?
+
+    Notes:
+      -
+
+  4. When a user gives an invalid or unclear answer, how does Bryte re-prompt?
+
+    Notes:
+      -
+
+  5. How does Bryte signal "I have everything I need" before taking action?
+
+    Notes:
+      -
+
+REFERENCE FLOWS
+----------------------------------------
+The following are the expected one-at-a-time sequences for common Phase 1 flows. These serve as the baseline for how Bryte should behave when collecting information step by step. Use these to ground the scenario discussions and audit checks.
+
+  PTO Request — One-at-a-Time
+    User: I want to request PTO.
+    Bryte: What is your start date?
+    User: Next Monday.
+    Bryte: What is your end date?
+    User: Next Friday.
+    Bryte: What is the reason for your request?
+    User: Vacation.
+
+  Benefits Clarification — One-at-a-Time
+    User: Tell me about our medical benefits.
+    Bryte: Are you asking about the current plan year or a future one?
+    User: Current year.
+    Bryte: Which medical plan are you interested in?
+    User: The PPO plan.
+
+  Timesheet Correction — One-at-a-Time
+    User: I need to fix my timesheet for last Tuesday.
+    Bryte: What time did you start work on that day?
+    User: 8 AM.
+    Bryte: What time did you finish work?
+    User: 4 PM.
+
+SCENARIOS
+----------------------------------------
+
+  Scenario 1: User Provides Multiple Answers at Once
+  Context: User volunteers all the information Bryte needs in a single message, before being asked individual questions.
+
+  Dialogue:
+    User: I want to take PTO from Monday to Friday for vacation.
+
+  Options:
+    [Phase 1] Extract and Confirm All at Once (0 votes)
+      Got it — PTO from Monday to Friday for vacation. Should I submit this request?
+      Note: Bryte accepts everything provided and moves straight to confirmation. Efficient but skips the structured one-at-a-time loop entirely.
+
+    [Phase 1] Extract All, Confirm Each Individually (0 votes)
+      I see your start date is Monday — is that correct?
+      (then walks through end date and reason one by one)
+      Note: Bryte acknowledges all the information but still walks through each field to confirm. Structured and thorough, but may feel repetitive to the user.
+
+    [Phase 1] Ignore Extras, Re-ask in Sequence (0 votes)
+      What is your start date?
+      (re-asks everything regardless of what was already provided)
+      Note: Bryte disregards what the user volunteered and follows the fixed sequence. Simple to implement but may frustrate users who feel they already answered.
+
+    [Goal] Intelligent Extraction with Enriched Confirmation (0 votes)
+      I'll put in a PTO request for you — Monday March 23rd through Friday the 27th for vacation. You have 80 hours of PTO remaining. Should I submit it? Your manager Sarah will be notified automatically.
+      Note: Bryte extracts all information, resolves relative dates to actual dates, pulls contextual data (PTO balance, manager name), and confirms naturally. Requires system integrations and richer prompt logic.
+
+  Audit Check:
+    Run this scenario against the current agent. Record the actual response.
+    Actual agent response: ___
+    Passes Phase 1? Yes / No
+    Notes: ___
+
+  ----------------------------------------
+
+  Scenario 2: User Gives an Invalid Answer
+  Context: Bryte asks a specific question and the user provides an answer that cannot be understood or processed.
+
+  Dialogue:
+    Bryte: What is your start date?
+    User: Next Blurday
+
+  Options:
+    [Phase 1] Simple Re-ask (0 votes)
+      I didn't understand that. What is your start date?
+      Note: Minimal response. Gets the job done but gives the user no help in correcting their answer.
+
+    [Phase 1] Re-ask with Guidance (0 votes)
+      I couldn't recognize that as a date. Could you try something like 'March 5th' or 'next Monday'?
+      Note: Tells the user what went wrong and provides example formats. More helpful without adding complexity.
+
+    [Phase 1] Re-ask with What Was Understood (0 votes)
+      I wasn't able to identify a date from that. What date would you like your PTO to start?
+      Note: Acknowledges the failure and rephrases the question. Slightly more conversational.
+
+    [Goal] Contextual Recovery with Suggestions (0 votes)
+      I didn't catch that — did you mean next Thursday or next Tuesday? You can also give me a specific date like March 5th.
+      Note: Bryte attempts to guess what the user meant based on similarity, offers multiple options, and provides a fallback format. Requires fuzzy matching and more sophisticated error handling.
+
+  Audit Check:
+    Run this scenario against the current agent. Record the actual response.
+    Actual agent response: ___
+    Passes Phase 1? Yes / No
+    Notes: ___
+
+  ----------------------------------------
+
+  Scenario 3: Confirmation Before Action
+  Context: Bryte has finished collecting all required information for a PTO request and needs to decide how to proceed before submitting.
+
+  Dialogue:
+    Bryte has collected: start date (Monday), end date (Friday), reason (vacation).
+
+  Options:
+    [Phase 1] Summary Then Explicit Ask (0 votes)
+      Here's what I have: PTO from Monday to Friday for vacation. Should I submit this?
+      Note: Shows a clean summary and waits for explicit approval. Safe and predictable.
+
+    [Phase 1] Summary Then Submit Automatically (0 votes)
+      I've submitted your PTO request: Monday to Friday for vacation. You'll receive a confirmation email.
+      Note: Skips the approval step. Faster but risky — the user has no chance to correct mistakes before submission.
+
+    [Phase 1] No Summary, Just Confirm Action (0 votes)
+      Your PTO request has been submitted. You'll receive a confirmation.
+      Note: No summary at all. Fastest path but the user has no visibility into what was submitted.
+
+    [Goal] Rich Summary with Proactive Context (0 votes)
+      Here's your PTO request: Monday March 23rd through Friday March 27th (5 days, 40 hours). You'll have 40 hours remaining after this. Should I submit it to Sarah for approval?
+      Note: Resolves dates, calculates duration and remaining balance, names the approver. Gives the user full confidence in what they are submitting. Requires system integrations.
+
+  Audit Check:
+    Run this scenario against the current agent. Record the actual response.
+    Actual agent response: ___
+    Passes Phase 1? Yes / No
+    Notes: ___
+
+  ----------------------------------------
+
+  Scenario 4: User Answers a Question That Hasn't Been Asked Yet
+  Context: Bryte asks one question, but the user's response includes an answer to a later question in the sequence as well.
+
+  Dialogue:
+    Bryte: What is your start date?
+    User: Monday. And the reason is a dentist appointment.
+
+  Options:
+    [Phase 1] Acknowledge Both, Continue to Next Unanswered (0 votes)
+      Got it — starting Monday for a dentist appointment. What is your end date?
+      Note: Bryte accepts both pieces of information and moves to the next unanswered question. Respectful of the user's input and efficient.
+
+    [Phase 1] Acknowledge Only What Was Asked, Hold the Rest (0 votes)
+      Got it — starting Monday. What is your end date?
+      (later still asks for reason, even though user already said it)
+      Note: Bryte only processes the answer to the question it asked. Simpler logic but may frustrate the user by re-asking something they already provided.
+
+    [Goal] Natural Acknowledgment with Smart Completion (0 votes)
+      Starting Monday for a dentist appointment — will you just need that one day off, or more than one day?
+      Note: Bryte extracts both answers, recognizes that a dentist appointment is typically short, and asks a smarter follow-up instead of the generic "what is your end date." Requires intent understanding and contextual reasoning.
+
+  Audit Check:
+    Run this scenario against the current agent. Record the actual response.
+    Actual agent response: ___
+    Passes Phase 1? Yes / No
+    Notes: ___
+
+AGREE / DISAGREE STATEMENTS
+----------------------------------------
+
+  Statement: "Bryte should never re-ask a question the user has already clearly answered, even if it wasn't the question Bryte asked."
+  Context: This tests whether the team values strict one-at-a-time sequence or smart extraction within a one-at-a-time flow.
+  Agree (0): none
+  Disagree (0): none
+
+  Statement: "The question order for a given flow should always be the same, regardless of what the user volunteers."
+  Context: If a user says their reason first, does Bryte still follow start date, then end date, then reason order?
+  Agree (0): none
+  Disagree (0): none
+
+  Statement: "Bryte should always show a full summary and ask for confirmation before taking any action, even for simple two-field requests."
+  Context: Does confirmation add trust, or does it add friction for simple tasks?
+  Agree (0): none
+  Disagree (0): none
+
+CHECKLIST
+----------------------------------------
+  Progress: 0/6
+  [ ] Confirmation that no questions will be grouped together in a single message from Bryte during Phase 1.
+  [ ] Agreed on the default one-at-a-time conversational loop for Phase 1.
+  [ ] Agreement on the pre-determined, fixed sequence of questions for common Phase 1 flows (e.g., PTO, timesheet corrections, benefits clarification).
+  [ ] Decided how Bryte handles multi-answer responses in Phase 1.
+  [ ] Defined the re-prompting strategy for invalid or unclear answers in Phase 1.
+  [ ] Confirmed whether Bryte must summarize and get explicit approval before acting in Phase 1.
+
+RELATED CRITERIA
+----------------------------------------
+  - Questions grouped by topic: Phase 1 = 'No — asks questions as they come up'
+  - One question at a time in Phase 1
+  - Graceful handling of partial information
+
+============================================================
+  Exported on February 18, 2026
+============================================================

@@ -1,0 +1,214 @@
+1. Data Architecture (Critical)
+
+Checklist items must NOT be hardcoded or duplicated.
+
+Checklist criteria must be dynamically generated from the Principles data source.
+
+Principles Data Structure
+
+Each Principle Category contains:
+
+id
+
+name
+
+criteria: [
+{
+id,
+name,
+createdAt,
+updatedAt
+}
+]
+
+Assessment Data Structure
+
+Each Assessment contains:
+
+id
+
+agentName
+
+release
+
+reviewer
+
+status (Draft / In Progress / Completed)
+
+createdBy
+
+createdAt
+
+lastUpdatedBy
+
+lastUpdatedAt
+
+checklistItems: [
+{
+criterionId,
+evaluationState, // "meets" | "does_not_meet" | "not_reviewed"
+comment (optional),
+acknowledgedNew (boolean)
+}
+]
+
+Important:
+
+Do NOT store criterion name in the assessment.
+
+Render criterion name dynamically using criterionId reference.
+
+If principle name or criterion text changes, assessment UI must reflect updated name automatically.
+
+2. Auto-Include New Criteria
+
+If a new criterion is added to a principle:
+
+It must automatically appear in ALL existing assessments.
+
+Default evaluationState = "not_reviewed"
+
+acknowledgedNew = false
+
+This must not overwrite existing evaluation data.
+
+3. Visual Treatment for New / Updated Criteria
+Newly Added Criterion
+
+If:
+criterion.createdAt > assessment.createdAt
+
+Then:
+
+Show small "NEW" badge next to the criterion label
+
+Apply subtle background highlight
+
+Once user interacts (changes state from not_reviewed OR manually acknowledges), set acknowledgedNew = true
+
+Remove highlight + NEW badge
+
+Updated Criterion Text
+
+If:
+criterion.updatedAt > assessment.createdAt
+
+Then:
+
+Show small "Updated" badge
+
+Optional tooltip: "Updated on [date]"
+
+Do NOT highlight aggressively.
+Do NOT treat as new unless created after assessment.
+
+4. Replace Binary Checkbox with 3-State Evaluation
+
+Remove simple checkbox behavior.
+
+Each criterion must support:
+
+Meets Criteria
+
+Does Not Meet
+
+Not Reviewed (default)
+
+Use one of:
+
+Option A: Radio group
+Option B: Segmented control
+Option C: Toggle group
+
+Default state = "not_reviewed"
+
+Do NOT strike through items when marked.
+Keep text fully visible.
+
+5. Separate Review Progress from Agent Quality
+Review Progress
+
+Definition:
+(# of items where state != "not_reviewed") / total criteria
+
+Display at top of checklist:
+
+Review Progress: 14 / 76 Criteria Reviewed
+
+Also display per category:
+
+Orchestrator
+8 / 19 Reviewed
+
+Agent Quality (Optional)
+
+Definition:
+
+of "meets" / total criteria
+
+Do NOT label this as completion.
+Do NOT confuse with review progress.
+
+6. Category-Level Display
+
+Each Principle Category section must show:
+
+Category name
+
+Reviewed count (e.g., 8 / 19 Reviewed)
+
+Expand/collapse behavior
+
+Criteria listed beneath.
+
+7. Metadata Integrity
+
+When ANY evaluation state changes:
+
+Update assessment.lastUpdatedAt
+
+Update assessment.lastUpdatedBy
+
+Do NOT modify createdAt or createdBy.
+
+8. Do Not Use Strike-Through
+
+Checked or evaluated items must:
+
+Remain fully readable
+
+Use color or icon indicators instead
+
+Not reduce opacity
+
+This is an evaluation system, not a task list.
+
+9. Status Control (Review Lifecycle)
+
+Keep manual status dropdown:
+
+Draft
+
+In Progress
+
+Completed
+
+Do NOT auto-change status based on evaluation states.
+
+Status is independent of checklist state.
+
+10. Final Goal
+
+The page must:
+
+Dynamically reflect principle updates
+
+Auto-include new criteria
+
+Clearly indicate NEW or Updated criteria
+
+Distinguish review progress from agent quality
+
+Maintain audit integrity
+
+This is an evaluation governance tool, not a basic checklist.
