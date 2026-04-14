@@ -1,0 +1,466 @@
+[
+  {
+    "id": "29bf19e2-505f-4ef0-9aad-3ae6a2d786cb",
+    "scenario_id": "rv-sm-1-c2",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "Debug_mtQO",
+    "author_id": "98431ba7-5941-4bea-9b4f-13b0c4d62b1a",
+    "reason": null
+  },
+  {
+    "id": "93b79fb8-493b-42cb-b007-d99e318b1107",
+    "scenario_id": "qg-s2",
+    "option_id": "qg-s2-o2",
+    "author_name": "",
+    "author_id": "04c4c510-9ca8-44c1-8709-f1dbc1ea11c9",
+    "reason": null
+  },
+  {
+    "id": "0ffd8c98-baa9-4858-90b4-cf62d7986b80",
+    "scenario_id": "cc-sm-1-c1",
+    "option_id": "cc-sm-1-b1",
+    "author_name": "TestPM",
+    "author_id": "86bb5b91-5931-4365-a600-4b6bde58b27f",
+    "reason": null
+  },
+  {
+    "id": "faa587fa-be47-4972-8e7b-734a89597ed1",
+    "scenario_id": "cc-sm-1-c2",
+    "option_id": "cc-sm-1-b3",
+    "author_name": "TestPM",
+    "author_id": "86bb5b91-5931-4365-a600-4b6bde58b27f",
+    "reason": null
+  },
+  {
+    "id": "26851185-9fb3-49aa-93fc-5bf924bef027",
+    "scenario_id": "cc-sm-1-c3",
+    "option_id": "cc-sm-1-b3",
+    "author_name": "TestPM",
+    "author_id": "86bb5b91-5931-4365-a600-4b6bde58b27f",
+    "reason": null
+  },
+  {
+    "id": "e5a2835b-d84c-4347-b325-47f53340aafb",
+    "scenario_id": "cc-sm-1-c4",
+    "option_id": "cc-sm-1-b1",
+    "author_name": "TestPM",
+    "author_id": "86bb5b91-5931-4365-a600-4b6bde58b27f",
+    "reason": null
+  },
+  {
+    "id": "8e1a8b67-ced2-4bfa-b789-31d735e2afdd",
+    "scenario_id": "cc-sm-1-c5",
+    "option_id": "cc-sm-1-b2",
+    "author_name": "TestPM",
+    "author_id": "86bb5b91-5931-4365-a600-4b6bde58b27f",
+    "reason": null
+  },
+  {
+    "id": "03744bec-404c-4d16-8d1a-9ac438d2735c",
+    "scenario_id": "rv-sm-1-c1",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "Tester_bpCS",
+    "author_id": "2b9d55ab-5aec-42f8-beb2-bc028d0e016e",
+    "reason": null
+  },
+  {
+    "id": "89aa98ee-6cd6-4c3a-84e5-339cc44e3048",
+    "scenario_id": "rv-sm-1-c2",
+    "option_id": "rv-sm-1-b3",
+    "author_name": "Tester_bpCS",
+    "author_id": "2b9d55ab-5aec-42f8-beb2-bc028d0e016e",
+    "reason": "Depends on whether they need the full enrollment steps or just the deadline"
+  },
+  {
+    "id": "87fe71eb-b3b0-4027-9d89-1dd52454ebd6",
+    "scenario_id": "rv-sm-1-c3",
+    "option_id": "rv-sm-1-b3",
+    "author_name": "Tester_bpCS",
+    "author_id": "2b9d55ab-5aec-42f8-beb2-bc028d0e016e",
+    "reason": "Could be simple or complex depending on what specific policy details they need"
+  },
+  {
+    "id": "06263a1f-a4eb-4286-87f8-7f870c92e01c",
+    "scenario_id": "rv-sm-1-c1",
+    "option_id": "rv-sm-1-b3",
+    "author_name": "Automated Tester",
+    "author_id": "864376de-36eb-4d9d-9592-52e95d76d859",
+    "reason": "Context matters here"
+  },
+  {
+    "id": "a951298d-8da9-49b7-965b-0d069ec84571",
+    "scenario_id": "rv-sm-1-c3",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "Debug_mtQO",
+    "author_id": "98431ba7-5941-4bea-9b4f-13b0c4d62b1a",
+    "reason": null
+  },
+  {
+    "id": "a672ac17-3a02-4295-8047-ab1dddd93515",
+    "scenario_id": "rv-sm-1-c4",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "Debug_mtQO",
+    "author_id": "98431ba7-5941-4bea-9b4f-13b0c4d62b1a",
+    "reason": null
+  },
+  {
+    "id": "3d98ab1c-dbf3-4337-bc52-36c017a0a8d1",
+    "scenario_id": "rv-sm-1-c5",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "Debug_mtQO",
+    "author_id": "98431ba7-5941-4bea-9b4f-13b0c4d62b1a",
+    "reason": null
+  },
+  {
+    "id": "3fbf4ada-64e4-4d4c-a205-4241e2e8452e",
+    "scenario_id": "rv-sm-1-c6",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "Debug_mtQO",
+    "author_id": "98431ba7-5941-4bea-9b4f-13b0c4d62b1a",
+    "reason": null
+  },
+  {
+    "id": "ed746d67-9e73-4464-9266-e056133eb33d",
+    "scenario_id": "rv-sm-2-c1",
+    "option_id": "rv-sm-2-b1",
+    "author_name": "Tester-a-R9",
+    "author_id": "0ea76cbb-d024-4a16-a320-1c8feaf1d387",
+    "reason": null
+  },
+  {
+    "id": "ba3c7faf-2831-4476-8d6b-478b81e8bf74",
+    "scenario_id": "rv-sm-3-c1",
+    "option_id": "rv-sm-3-b2",
+    "author_name": "Tester-a-R9",
+    "author_id": "0ea76cbb-d024-4a16-a320-1c8feaf1d387",
+    "reason": null
+  },
+  {
+    "id": "9bd5b0a2-b3cc-4ac4-afbb-17dba0405135",
+    "scenario_id": "rv-sm-3-c1",
+    "option_id": "rv-sm-3-b2",
+    "author_name": "Tester-cGB9",
+    "author_id": "d1ce7ac2-5fa1-49e8-ab8b-9a9695215cb2",
+    "reason": null
+  },
+  {
+    "id": "ee5be2e3-eb2d-48c2-aad6-57b0747c1fdd",
+    "scenario_id": "rv-sm-3-c1",
+    "option_id": "rv-sm-3-b1",
+    "author_name": "Tester-gTkX",
+    "author_id": "fc4d459b-12b8-4f30-a902-60dc7603ccc7",
+    "reason": null
+  },
+  {
+    "id": "a85380b7-ee8e-4493-8b7e-1f27f69fd3aa",
+    "scenario_id": "rv-sm-3-c2",
+    "option_id": "rv-sm-3-b2",
+    "author_name": "Tester-gTkX",
+    "author_id": "fc4d459b-12b8-4f30-a902-60dc7603ccc7",
+    "reason": "Your current job title is Senior Software Engineer."
+  },
+  {
+    "id": "a9548d18-26fb-4f8a-be3c-b4b87e8f79d9",
+    "scenario_id": "rv-sm-3-c3",
+    "option_id": "rv-sm-3-b3",
+    "author_name": "Tester-gTkX",
+    "author_id": "fc4d459b-12b8-4f30-a902-60dc7603ccc7",
+    "reason": "The company offers 12 weeks of paid parental leave."
+  },
+  {
+    "id": "86eb4e59-e869-46db-9988-72b0bc920b54",
+    "scenario_id": "cc-s2",
+    "option_id": "cc-s2-o2",
+    "author_name": "Automated Tester",
+    "author_id": "8d36e2c0-fee1-471b-a511-96146c46cec3",
+    "reason": null
+  },
+  {
+    "id": "e6f1113f-8913-4ca3-a003-65f2af66a710",
+    "scenario_id": "rv-sm-1-c1",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "Tester_rjSv",
+    "author_id": "048caacd-255d-45d6-9780-1b88ce264898",
+    "reason": null
+  },
+  {
+    "id": "e88fbaeb-f0a4-4fcc-b186-2d5dbdf40eb0",
+    "scenario_id": "rv-sm-1-c4",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "Tester_rjSv",
+    "author_id": "048caacd-255d-45d6-9780-1b88ce264898",
+    "reason": null
+  },
+  {
+    "id": "ae3ab39b-8d12-4447-8c05-fafd54103f2b",
+    "scenario_id": "rv-sm-1-c6",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "Tester_rjSv",
+    "author_id": "048caacd-255d-45d6-9780-1b88ce264898",
+    "reason": null
+  },
+  {
+    "id": "cdecb0aa-3a4e-48b8-a3a4-30cf9e49dce0",
+    "scenario_id": "rv-sm-1-c8",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "Tester_rjSv",
+    "author_id": "048caacd-255d-45d6-9780-1b88ce264898",
+    "reason": null
+  },
+  {
+    "id": "a2db3c75-e1c6-4bd7-a037-d6053c7b8c2b",
+    "scenario_id": "rv-sm-1-c2",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "Tester_rjSv",
+    "author_id": "048caacd-255d-45d6-9780-1b88ce264898",
+    "reason": null
+  },
+  {
+    "id": "c188712d-a7e2-4fce-9368-774086ad62c3",
+    "scenario_id": "rv-sm-1-c3",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "Tester_rjSv",
+    "author_id": "048caacd-255d-45d6-9780-1b88ce264898",
+    "reason": null
+  },
+  {
+    "id": "8c2c37c9-41f4-4aa8-8ab3-2f56649fb833",
+    "scenario_id": "rv-sm-1-c5",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "Tester_rjSv",
+    "author_id": "048caacd-255d-45d6-9780-1b88ce264898",
+    "reason": null
+  },
+  {
+    "id": "a2e599f1-7b0b-4717-aa41-c93e2ff45c63",
+    "scenario_id": "rv-sm-1-c7",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "Tester_rjSv",
+    "author_id": "048caacd-255d-45d6-9780-1b88ce264898",
+    "reason": null
+  },
+  {
+    "id": "1ecd3e91-f2d9-45c7-bc57-201b85840d4f",
+    "scenario_id": "rv-sm-1-c2",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "kq",
+    "author_id": "74872692-0243-4176-8a7b-732b33260891",
+    "reason": null
+  },
+  {
+    "id": "a759e7c7-ddee-451b-9759-1ef9242af2ee",
+    "scenario_id": "rv-sm-1-c7",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "Debug_mtQO",
+    "author_id": "98431ba7-5941-4bea-9b4f-13b0c4d62b1a",
+    "reason": null
+  },
+  {
+    "id": "ccf37a47-962d-4f83-975b-9cf094140da1",
+    "scenario_id": "rv-sm-1-c1",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "kq",
+    "author_id": "74872692-0243-4176-8a7b-732b33260891",
+    "reason": null
+  },
+  {
+    "id": "eb36d807-3a0c-4c48-ae58-15680ebac93e",
+    "scenario_id": "rv-sm-1-c1",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "Debug_mtQO",
+    "author_id": "98431ba7-5941-4bea-9b4f-13b0c4d62b1a",
+    "reason": null
+  },
+  {
+    "id": "11b7c1a7-6531-4e93-86a1-50e2ea43a00d",
+    "scenario_id": "rv-sm-1-c8",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "Debug_mtQO",
+    "author_id": "98431ba7-5941-4bea-9b4f-13b0c4d62b1a",
+    "reason": null
+  },
+  {
+    "id": "9d9c7eda-8302-4b49-a5f0-e647aceeeb0e",
+    "scenario_id": "rv-sm-1-c1",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "ItDepends_DPLm",
+    "author_id": "3f5cbcff-e74f-4d86-9575-d17b3b815097",
+    "reason": null
+  },
+  {
+    "id": "7a537440-4cfd-48f2-9ee7-d4fbbe3ff15d",
+    "scenario_id": "rv-sm-1-c2",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "ItDepends_DPLm",
+    "author_id": "3f5cbcff-e74f-4d86-9575-d17b3b815097",
+    "reason": null
+  },
+  {
+    "id": "2015f023-4be9-4f82-9be0-48dce3ce3d58",
+    "scenario_id": "rv-sm-1-c3",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "ItDepends_DPLm",
+    "author_id": "3f5cbcff-e74f-4d86-9575-d17b3b815097",
+    "reason": null
+  },
+  {
+    "id": "00d13e90-b1f4-4409-afb5-3094b904061e",
+    "scenario_id": "rv-sm-1-c4",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "ItDepends_DPLm",
+    "author_id": "3f5cbcff-e74f-4d86-9575-d17b3b815097",
+    "reason": null
+  },
+  {
+    "id": "61257a0b-d22d-475c-854f-30ba56136e85",
+    "scenario_id": "rv-sm-1-c5",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "ItDepends_DPLm",
+    "author_id": "3f5cbcff-e74f-4d86-9575-d17b3b815097",
+    "reason": null
+  },
+  {
+    "id": "6737f7c7-2344-475a-8695-3e78249b413b",
+    "scenario_id": "rv-sm-1-c6",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "ItDepends_DPLm",
+    "author_id": "3f5cbcff-e74f-4d86-9575-d17b3b815097",
+    "reason": null
+  },
+  {
+    "id": "f5453069-8e89-460a-8b38-f1eb3d316353",
+    "scenario_id": "rv-sm-1-c7",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "ItDepends_DPLm",
+    "author_id": "3f5cbcff-e74f-4d86-9575-d17b3b815097",
+    "reason": null
+  },
+  {
+    "id": "02f8622b-7309-4c61-95f7-a6d53f3eb8fd",
+    "scenario_id": "rv-sm-1-c8",
+    "option_id": "rv-sm-1-b3",
+    "author_name": "ItDepends_DPLm",
+    "author_id": "3f5cbcff-e74f-4d86-9575-d17b3b815097",
+    "reason": "Depends on the plan type"
+  },
+  {
+    "id": "1ca85186-f6ac-4a5c-bb63-778c74ab4f1a",
+    "scenario_id": "rv-sm-1-c3",
+    "option_id": "rv-sm-1-b3",
+    "author_name": "kq",
+    "author_id": "74872692-0243-4176-8a7b-732b33260891",
+    "reason": null
+  },
+  {
+    "id": "295a680c-ba32-407f-8c0d-0d83dfec93d2",
+    "scenario_id": "rv-sm-1-c4",
+    "option_id": "rv-sm-1-b3",
+    "author_name": "kq",
+    "author_id": "74872692-0243-4176-8a7b-732b33260891",
+    "reason": null
+  },
+  {
+    "id": "fc538189-4318-466a-9ede-e0be74c98308",
+    "scenario_id": "rv-sm-1-c5",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "kq",
+    "author_id": "74872692-0243-4176-8a7b-732b33260891",
+    "reason": null
+  },
+  {
+    "id": "6598bc01-11ab-4bcf-bdf7-1accdf0f3310",
+    "scenario_id": "rv-sm-1-c8",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "kq",
+    "author_id": "74872692-0243-4176-8a7b-732b33260891",
+    "reason": null
+  },
+  {
+    "id": "897b31ff-27aa-46b8-aec3-5409fa994d6a",
+    "scenario_id": "rv-sm-1-c1",
+    "option_id": "rv-sm-1-b3",
+    "author_name": "FlowTest_ndbZ",
+    "author_id": "93b32250-8f83-478e-abae-09f8156d4053",
+    "reason": null
+  },
+  {
+    "id": "eaa38616-6d9c-4262-8902-9e3c985f7815",
+    "scenario_id": "rv-sm-1-c7",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "kq",
+    "author_id": "74872692-0243-4176-8a7b-732b33260891",
+    "reason": null
+  },
+  {
+    "id": "80a78f99-90cb-46a7-8265-064120724ee4",
+    "scenario_id": "rv-sm-1-c6",
+    "option_id": "rv-sm-1-b3",
+    "author_name": "kq",
+    "author_id": "74872692-0243-4176-8a7b-732b33260891",
+    "reason": null
+  },
+  {
+    "id": "02e8199e-4f78-4382-894c-27b379fd21eb",
+    "scenario_id": "rv-sm-1-c2",
+    "option_id": "rv-sm-1-b3",
+    "author_name": "FlowTest_ndbZ",
+    "author_id": "93b32250-8f83-478e-abae-09f8156d4053",
+    "reason": null
+  },
+  {
+    "id": "8d49b2e9-e2af-4e94-8675-4121aca9091e",
+    "scenario_id": "rv-sm-1-c5",
+    "option_id": "rv-sm-1-b3",
+    "author_name": "FlowTest_ndbZ",
+    "author_id": "93b32250-8f83-478e-abae-09f8156d4053",
+    "reason": null
+  },
+  {
+    "id": "992d5c27-5b68-4f51-8127-1f559f8275dd",
+    "scenario_id": "rv-sm-1-c3",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "FlowTest_ndbZ",
+    "author_id": "93b32250-8f83-478e-abae-09f8156d4053",
+    "reason": null
+  },
+  {
+    "id": "28597eaf-3454-4be9-b30d-dc5363ac988a",
+    "scenario_id": "rv-sm-1-c4",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "FlowTest_ndbZ",
+    "author_id": "93b32250-8f83-478e-abae-09f8156d4053",
+    "reason": null
+  },
+  {
+    "id": "95d2388b-3e56-4b99-9ec3-8decb5cdf50d",
+    "scenario_id": "rv-sm-1-c6",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "FlowTest_ndbZ",
+    "author_id": "93b32250-8f83-478e-abae-09f8156d4053",
+    "reason": null
+  },
+  {
+    "id": "634948e4-a4d3-4f12-8418-49378a9bfda5",
+    "scenario_id": "rv-sm-1-c7",
+    "option_id": "rv-sm-1-b2",
+    "author_name": "FlowTest_ndbZ",
+    "author_id": "93b32250-8f83-478e-abae-09f8156d4053",
+    "reason": null
+  },
+  {
+    "id": "19c0c749-8a1e-4f26-99f2-248de5003768",
+    "scenario_id": "rv-sm-1-c8",
+    "option_id": "rv-sm-1-b1",
+    "author_name": "FlowTest_ndbZ",
+    "author_id": "93b32250-8f83-478e-abae-09f8156d4053",
+    "reason": null
+  },
+  {
+    "id": "db166fc6-5007-4c3c-b08f-468f0f658f41",
+    "scenario_id": "orch8-sm-1-c1",
+    "option_id": "orch8-sm-1-b1",
+    "author_name": "Tester_3Fup3w",
+    "author_id": "bf8c2eae-53ca-4f78-8172-ca72349b88de",
+    "reason": null
+  }
+]

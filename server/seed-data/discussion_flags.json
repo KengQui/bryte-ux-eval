@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1307b497-660e-483f-a5b2-c295483e4037",
+    "criterion_key": "Orchestrator::Misroute detection and correction",
+    "category": "Orchestrator",
+    "flagged": false,
+    "flagged_at": "2026-03-04 06:30:16.048"
+  },
+  {
+    "id": "d61f7657-6633-4928-b0bf-5e2e26b8f83b",
+    "criterion_key": "Orchestrator::Test criterion",
+    "category": "Orchestrator",
+    "flagged": true,
+    "flagged_at": "2026-03-04 06:30:21.919882"
+  },
+  {
+    "id": "43c4cbcf-3b34-4e40-8488-a4537853e304",
+    "criterion_key": "Orchestrator::Route to correct agent based on intent",
+    "category": "Orchestrator",
+    "flagged": false,
+    "flagged_at": "2026-03-04 06:31:16.069"
+  },
+  {
+    "id": "6d940528-f13b-4654-9073-5c10eb847508",
+    "criterion_key": "Conversation Flow::Recap collected inputs before proceeding",
+    "category": "Conversation Flow",
+    "flagged": true,
+    "flagged_at": "2026-03-04 14:12:56.195319"
+  },
+  {
+    "id": "6d8da72d-6303-4d9e-9b57-a2da8a2533de",
+    "criterion_key": "Conversation Flow::Confirm at the right moment in the flow",
+    "category": "Conversation Flow",
+    "flagged": true,
+    "flagged_at": "2026-03-04 14:13:04.763803"
+  }
+]

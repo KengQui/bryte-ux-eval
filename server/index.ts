@@ -3,6 +3,7 @@ import { registerRoutes } from "./routes";
 import { serveStatic } from "./static";
 import { createServer } from "http";
 import { seedAllData } from "./seed-decisions";
+import { seedUserData } from "./seed-user-data";
 import { pool } from "./db";
 
 const app = express();
@@ -114,6 +115,8 @@ app.use((req, res, next) => {
         const { storage } = await import("./storage");
         await storage.syncCriteriaFromFramework();
         log("Criteria sync complete");
+        await seedUserData();
+        log("User data seeding complete");
       }).catch((err) => {
         console.error("Startup sync failed:", err);
       });

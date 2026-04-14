@@ -1,0 +1,716 @@
+[
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b013",
+    "topic_id": "empathy-sensitive-topics",
+    "label": "Define the list of 'sensitive' HR topics that require empathetic language by default.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "91c7e457-159b-4b9c-865b-e33089ce7a7b",
+    "topic_id": "tone-voice",
+    "label": "Create guidelines for handling sensitive topics with appropriate empathy.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b012",
+    "topic_id": "empathy-escalation",
+    "label": "Decide how Bryte handles explicit 'let me talk to a person' requests — immediate or with one more try.",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b001",
+    "topic_id": "empathy-cue-detection",
+    "label": "Define emotional signal categories (frustration, urgency, sadness, anger) and their detection heuristics for Phase 1.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "d5e6f7a8-b9c0-1234-defa-123456789013",
+    "topic_id": "confirmation-criteria",
+    "label": "Established consistent Phase 1 fallback behavior for 'No' or ambiguous confirmation responses.",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-ef01-700000000002",
+    "topic_id": "recovery-escalation",
+    "label": "Decide whether Bryte can provide caveated answers or must only provide fully verified information.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b007",
+    "topic_id": "empathy-acknowledgment",
+    "label": "Agree on whether Bryte should name detected emotions or just adjust behavior silently.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b008",
+    "topic_id": "empathy-acknowledgment",
+    "label": "Define how Bryte's response should differ between frustration and urgency.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "b3c4d5e6-f7a8-9012-bcde-f01234567891",
+    "topic_id": "confirmation-criteria",
+    "label": "Defined standard confirmation format and interaction pattern for Phase 1 (e.g., Yes/No buttons, text prompt).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b005",
+    "topic_id": "empathy-escalation",
+    "label": "Define what context Bryte passes to the human agent during handoff.",
+    "completed": false,
+    "order_index": 4
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b010",
+    "topic_id": "empathy-escalation",
+    "label": "Identify topics that should auto-trigger human escalation on first message (harassment, safety, legal).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "a1b2c3d4-2222-4bbb-cccc-222222222201",
+    "topic_id": "response-verbosity",
+    "label": "Defined 'simple' vs. 'complex' query distinction for Phase 1 response length.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "a1b2c3d4-2222-4bbb-cccc-222222222202",
+    "topic_id": "response-verbosity",
+    "label": "Listed rules for when proactive, time-sensitive context is permitted in Phase 1.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b009",
+    "topic_id": "empathy-escalation",
+    "label": "Define quantitative escalation triggers (message count, time spent, repeat sessions) for Phase 1.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "a1b2c3d4-2222-4bbb-cccc-222222222203",
+    "topic_id": "response-verbosity",
+    "label": "Identified scenarios where Bryte should not add context, even if related.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b011",
+    "topic_id": "empathy-escalation",
+    "label": "Agree on escalation phrasing: soft suggestion vs. strong recommendation vs. automatic action.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "0124b02f-ab01-4fdc-ab86-8772bbb269f8",
+    "topic_id": "question-grouping",
+    "label": "Confirmation of the immediate strategy for prompting the user again for a single piece of information when an invalid or unclear response is received.",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "d5977a31-f1c6-467f-aff5-db6a783fb01c",
+    "topic_id": "orchestrator",
+    "label": "Agree on fallback behavior when no system matches the user's intent.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b002",
+    "topic_id": "empathy-cue-detection",
+    "label": "Decide whether Phase 1 uses keyword-only detection or includes subtle cue detection.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "a2b3c4d5-e6f7-8901-abcd-ef0123456780",
+    "topic_id": "confirmation-criteria",
+    "label": "Confirmed list of all Phase 1 actions requiring explicit user confirmation.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-ef01-700000000001",
+    "topic_id": "recovery-escalation",
+    "label": "Define how Bryte re-asks or clarifies when a user provides an unclear or invalid answer during information collection.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "24ba8746-a834-4d93-9ca6-8937cbb7b046",
+    "topic_id": "orchestrator-intent-detection",
+    "label": "Decided on intent detection approach for Phase 1 (keyword, NLP, or hybrid).",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "a6437720-e1b9-4711-b815-03d605e37f86",
+    "topic_id": "conversation-flow",
+    "label": "Establish a strategy for handling user-initiated topic shifts mid-process.",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "c4d5e6f7-a8b9-0123-cdef-012345678902",
+    "topic_id": "confirmation-criteria",
+    "label": "Agreed upon 1–2 reusable phrasing templates for confirmation prompts.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "678b7fe5-3f24-4b78-9927-4ba3a80a0532",
+    "topic_id": "tone-voice",
+    "label": "Agree on acceptable personality elements (greetings, casual language, expressions).",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "58ae2bb1-d3fb-496a-8da4-b79590a28c58",
+    "topic_id": "conversation-flow",
+    "label": "Define triggers for explicit resolution confirmation (e.g., before write actions, during multi-step forms).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "6023a6a4-b55b-422f-8b60-7032c3f3b0d8",
+    "topic_id": "conversation-flow",
+    "label": "Outline how 'context bridges' will be implemented at Goal state.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "18032996-2162-4eea-857a-d382bfdbf2f5",
+    "topic_id": "data-retention-persistence",
+    "label": "Definitive list of data types Bryte will temporarily store (e.g., active conversation context, unfinished form progress) for Phase 1.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "abf651ae-9eab-412d-b2d1-c141886ed595",
+    "topic_id": "question-grouping",
+    "label": "Confirmation that no questions will be grouped together in a single message from Bryte during Phase 1.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "84565456-c137-4016-8ed6-67fdaa0b5c09",
+    "topic_id": "orchestrator-intent-detection",
+    "label": "Documented the keyword list or intent categories for each agent.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "a2860f0b-562e-46d7-8923-707a3a87e36f",
+    "topic_id": "orchestrator-intent-detection",
+    "label": "Defined fallback behavior when no intent is detected with sufficient confidence.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "9332867d-6123-4c5c-877b-37f4c8b3e41c",
+    "topic_id": "data-retention-persistence",
+    "label": "Clear 'never store' list of highly sensitive data elements (e.g., SSN, full bank details, medical records) for Phase 1.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "fbd8f2bf-2afb-41dd-aa97-e45a0a434157",
+    "topic_id": "data-retention-persistence",
+    "label": "Agreed on Phase 1 state persistence duration for each stored data type: session-only, 24 hours, or another defined period.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "0d332dcf-5f5f-4d92-98d1-97a13b7804ea",
+    "topic_id": "data-retention-persistence",
+    "label": "Defined what constitutes a 'session' (tab close, inactivity timeout, logout, etc.).",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "0fb7e3b9-7fc6-4e57-b486-722861fd4f55",
+    "topic_id": "data-retention-persistence",
+    "label": "Decision on how Bryte handles completed transaction records — confirm pass-through to system of record with non-sensitive confirmation only.",
+    "completed": false,
+    "order_index": 4
+  },
+  {
+    "id": "3e23681b-4124-464a-bb97-1c5f0d9dd9ec",
+    "topic_id": "data-retention-persistence",
+    "label": "Decided whether Bryte will offer to resume incomplete tasks when users return within the persistence window.",
+    "completed": false,
+    "order_index": 5
+  },
+  {
+    "id": "282be724-6c18-4484-83a3-d4f19fc2dc7a",
+    "topic_id": "data-retention-persistence",
+    "label": "Basic strategy for how any temporarily stored data will be encrypted at rest.",
+    "completed": false,
+    "order_index": 6
+  },
+  {
+    "id": "d0b65938-43e4-4b00-b064-a3b82c3aa165",
+    "topic_id": "orchestrator-handoff-context",
+    "label": "Defined the standard handoff payload (what data travels between agents).",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "15c7ca60-6b86-4143-9e73-c28ab6723303",
+    "topic_id": "orchestrator-handoff-context",
+    "label": "Listed data types that must NOT be passed between agents for privacy/safety.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "b062ec42-534d-4d1c-a994-6da361cd2bd3",
+    "topic_id": "orchestrator-handoff-context",
+    "label": "Decided whether receiving agents acknowledge prior context or start fresh.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000014",
+    "topic_id": "orchestrator-session-boundaries",
+    "label": "Documented the relationship between session boundary UX and data retention policies.",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000024",
+    "topic_id": "orchestrator-agent-identity",
+    "label": "Documented tone guidelines that apply across all agents for Phase 1.",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "8cefbded-11ce-44a8-a331-368005266306",
+    "topic_id": "orchestrator-confidence-threshold",
+    "label": "Define confidence thresholds for routing decisions (e.g., >80% = auto-route, 50-80% = confirm, <50% = clarify).",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "15fca6c3-bc2e-49a3-ab56-80ae809e310e",
+    "topic_id": "orchestrator-confidence-threshold",
+    "label": "Document how multi-system queries are prioritized and sequenced.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000013",
+    "topic_id": "orchestrator-session-boundaries",
+    "label": "Defined how Bryte communicates session expiration (transparent, silent, or contextual).",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-bcde-400000000004",
+    "topic_id": "orchestrator-logging",
+    "label": "Reviewed privacy implications and decided what user data (if any) can be included in logs.",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-bcde-400000000006",
+    "topic_id": "orchestrator-logging",
+    "label": "Agreed on a review cadence for orchestrator logs (e.g., weekly accuracy reviews, monthly model retraining).",
+    "completed": false,
+    "order_index": 5
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000023",
+    "topic_id": "orchestrator-agent-identity",
+    "label": "Agreed on how capability differences are communicated without exposing multi-agent architecture.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000012",
+    "topic_id": "orchestrator-session-boundaries",
+    "label": "Agreed on whether timeout behavior differs by task type (form vs. Q&A).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-bcde-400000000001",
+    "topic_id": "orchestrator-logging",
+    "label": "Defined the list of logging events required for Phase 1.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000022",
+    "topic_id": "orchestrator-agent-identity",
+    "label": "Defined the policy on revealing vs. hiding agent switches from users.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000011",
+    "topic_id": "orchestrator-session-boundaries",
+    "label": "Defined the default resumption behavior when a user returns after idle time (proactive resume, fresh start, or subtle reminder).",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-bcde-400000000003",
+    "topic_id": "orchestrator-logging",
+    "label": "Identified how logging data will feed back into orchestrator improvements.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "3fb0a89f-7200-4514-9c8d-8f4f46db1317",
+    "topic_id": "question-grouping",
+    "label": "Agreement on the default, pre-determined sequence for questions within common Phase 1 flows (e.g., PTO, timesheet corrections, onboarding information).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000021",
+    "topic_id": "orchestrator-agent-identity",
+    "label": "Decided whether Bryte uses a unified persona or domain-adapted tone.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-bcde-400000000002",
+    "topic_id": "orchestrator-logging",
+    "label": "Agreed on the level of detail for each log event (e.g., top-N candidates, confidence scores).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b006",
+    "topic_id": "empathy-acknowledgment",
+    "label": "Agree on whether empathetic acknowledgment should always come before or after the transactional answer.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000003",
+    "topic_id": "orchestrator-misroute-recovery",
+    "label": "Set the repeat-misroute escalation threshold (e.g., after 2 or 3 misroutes).",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "76027fa6-0a56-4395-82b6-ccf866215b4a",
+    "topic_id": "orchestrator-routing-intent",
+    "label": "Decided on intent detection approach for Phase 1 (keyword, NLP, or hybrid).",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "96f130c1-1c42-401a-858c-cff5bf16fa4a",
+    "topic_id": "orchestrator-routing-intent",
+    "label": "Defined confidence thresholds for routing decisions (e.g., >80% = auto-route, 50-80% = confirm, <50% = clarify).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "aaed5302-6938-496b-875a-599be5c2c543",
+    "topic_id": "orchestrator-routing-intent",
+    "label": "Defined the standard fallback message and behavior when no agent matches.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-ef01-700000000004",
+    "topic_id": "recovery-escalation",
+    "label": "Create response templates for when users dispute a correct answer (stand firm, acknowledge discrepancy, offer HR connection).",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000002",
+    "topic_id": "orchestrator-misroute-recovery",
+    "label": "Agreed on re-route strategy after a misroute (offer choices, best guess, or open-ended).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-ef01-700000000003",
+    "topic_id": "recovery-escalation",
+    "label": "Define the conditions that trigger a caveat (e.g., data age, upcoming policy changes, known exceptions).",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000001",
+    "topic_id": "orchestrator-misroute-recovery",
+    "label": "Defined the correction acknowledgment style (apologize, silent redirect, or clarify intent).",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "8bf2ade9-f66b-4d40-8a15-887c738bef7e",
+    "topic_id": "orchestrator-mid-conversation-switching",
+    "label": "Listed the signals that trigger a mid-conversation agent switch (intent change, keyword, explicit topic shift).",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "858de4eb-ecb1-4730-a3eb-5d1e05febf26",
+    "topic_id": "orchestrator-topic-threads",
+    "label": "Defined the maximum number of concurrent topic threads for Phase 1.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "0fa3ab83-9051-4270-bf48-6ff52ac58fb0",
+    "topic_id": "orchestrator-multi-step-workflows",
+    "label": "Mapped all known multi-agent workflow sequences and their dependencies.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "afe92322-5962-4622-8e27-3cbeb14906b9",
+    "topic_id": "orchestrator-multi-step-workflows",
+    "label": "Defined failure handling for each step (retry, skip, or escalate).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "1b48827f-1fe7-4b3a-87cb-21e512dd59a9",
+    "topic_id": "orchestrator-mid-conversation-switching",
+    "label": "Defined behavior when a re-route happens during an active task or form.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "21b70f53-c846-4e48-b978-7f2378945b72",
+    "topic_id": "orchestrator-mid-conversation-switching",
+    "label": "Defined the default transition phrasing style (smooth, silent, or context-dependent).",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "9f3e4c45-3cfc-4af8-be9f-6be12d14a824",
+    "topic_id": "orchestrator-multi-step-workflows",
+    "label": "Decided whether multi-step workflows are shown as steps or presented as seamless.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "9c440a36-1e39-4334-93c9-bcedf9219ce5",
+    "topic_id": "orchestrator-topic-threads",
+    "label": "Agreed on behavior when a user returns to an earlier topic (resume vs. fresh start).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "791850a0-d781-489f-b3f2-43b69c9d94b5",
+    "topic_id": "tone-voice",
+    "label": "Define a tone spectrum (e.g., warm-professional to formal-serious) and map topics to appropriate tone levels.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-abcd-300000000004",
+    "topic_id": "orchestrator-misroute-recovery",
+    "label": "Documented how misroute events feed back into orchestrator improvement.",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b014",
+    "topic_id": "empathy-sensitive-topics",
+    "label": "Decide whether Bryte proactively offers EAP and support resources for sensitive topics.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b003",
+    "topic_id": "empathy-sensitive-topics",
+    "label": "Decide whether Phase 1 uses one universal empathy phrase or topic-specific templates.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "f5a6b7c8-d9e0-1234-ef01-700000000005",
+    "topic_id": "recovery-escalation",
+    "label": "Define how Bryte handles 'the policy doesn't cover my situation' — alternatives to offer and when to escalate.",
+    "completed": false,
+    "order_index": 4
+  },
+  {
+    "id": "c2d3e4f5-a6b7-8901-bcde-400000000005",
+    "topic_id": "orchestrator-logging",
+    "label": "Mapped each type of logged data to a specific improvement action (misroute detection, accuracy measurement, threshold tuning, or model training).",
+    "completed": false,
+    "order_index": 4
+  },
+  {
+    "id": "d3e4f5a6-b7c8-9012-cdef-500000000001",
+    "topic_id": "orchestrator-mid-conversation-switching",
+    "label": "Decided when Bryte should reference the previous topic during transitions (never repeat, context-dependent, or always bridge).",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-ef01-600000000001",
+    "topic_id": "performance-reliability",
+    "label": "Set response time thresholds for each indicator type (no indicator, typing indicator, progress message).",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "ba11511b-4ae9-4ba3-b775-de22461cd3f9",
+    "topic_id": "performance-reliability",
+    "label": "Set maximum acceptable response time thresholds (e.g., <2s for simple queries, <5s for complex lookups).",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "e0332894-7cce-49c0-bfba-91aa48f4928f",
+    "topic_id": "performance-reliability",
+    "label": "Define the 'thinking' indicator trigger time and messaging.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "30d46132-59fc-4568-b77d-8951b071d371",
+    "topic_id": "domain-knowledge",
+    "label": "Define how Bryte communicates knowledge boundaries (e.g., explicit 'I don't have information on that').",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "a82ddd75-ebc0-4433-ae21-97cf7ca7f452",
+    "topic_id": "domain-knowledge",
+    "label": "Establish a knowledge base update process and cadence.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "ac04b3bb-f11d-439f-9942-5af435edc774",
+    "topic_id": "domain-knowledge",
+    "label": "Decide whether Bryte can provide caveated answers or must only provide fully verified information.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "09fd3fc4-ea9a-4da5-95ad-e2171c5ea27c",
+    "topic_id": "performance-reliability",
+    "label": "Establish uptime targets (e.g., 99.5%) and maintenance communication protocols.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "a90cd972-4e09-499b-9ab7-9c2376333309",
+    "topic_id": "conversation-memory",
+    "label": "Define the context window size for within-session memory (number of turns or tokens).",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "0b1873fd-6447-4c18-92fe-afc80e21cf71",
+    "topic_id": "conversation-memory",
+    "label": "Decide whether cross-session memory is included in Phase 1 or deferred to Goal state.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "47c82579-9e80-44e7-9c2b-947d0a612032",
+    "topic_id": "conversation-memory",
+    "label": "Document privacy safeguards and data retention policies for conversation data.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-ef01-600000000002",
+    "topic_id": "performance-reliability",
+    "label": "Define the exact 'thinking' indicator trigger time (e.g., 2 seconds, 3 seconds).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-ef01-600000000003",
+    "topic_id": "performance-reliability",
+    "label": "Choose Phase 1 delay messaging pattern (simple wait message vs. estimated time vs. progressive updates).",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "e1a2b3c4-d5e6-4f78-9a0b-c1d2e3f4b004",
+    "topic_id": "empathy-sensitive-topics",
+    "label": "Identify which agents handle sensitive topics and need empathetic language by default.",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-ef01-600000000004",
+    "topic_id": "performance-reliability",
+    "label": "Classify each agent's primary operations into indicator categories.",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-ef01-600000000011",
+    "topic_id": "uptime-reliability",
+    "label": "Set uptime target for the service (e.g., 99.5%, 99.9%) and define how it's measured.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-ef01-600000000012",
+    "topic_id": "uptime-reliability",
+    "label": "Define maintenance communication templates (planned downtime greeting, per-feature notice, full outage page).",
+    "completed": false,
+    "order_index": 1
+  },
+  {
+    "id": "6f3905d6-58f7-4f56-ab3a-16a2daf54d42",
+    "topic_id": "orchestrator",
+    "label": "Document how multi-system queries are prioritized and sequenced.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "8266f75d-98c0-48a6-9bbd-b054fce2e644",
+    "topic_id": "question-grouping",
+    "label": "Defined strategy for how Bryte will respond if a user provides answers to multiple questions in a single turn.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-ef01-600000000013",
+    "topic_id": "uptime-reliability",
+    "label": "Decide whether Bryte stays partially available during partial outages or shows a blanket unavailable message.",
+    "completed": false,
+    "order_index": 2
+  },
+  {
+    "id": "e4f5a6b7-c8d9-0123-ef01-600000000014",
+    "topic_id": "uptime-reliability",
+    "label": "Classify each outage type into the appropriate communication strategy (proactive banner, on-demand notice, full page).",
+    "completed": false,
+    "order_index": 3
+  },
+  {
+    "id": "f6d97ab7-c8f6-48a8-a3f2-81d65f042c68",
+    "topic_id": "conversation-flow",
+    "label": "Agree on a default topic transition style for low-stakes, informational queries.",
+    "completed": false,
+    "order_index": 0
+  },
+  {
+    "id": "62ba8030-99c6-46dd-844e-88b55d367eef",
+    "topic_id": "orchestrator",
+    "label": "Define confidence thresholds for routing decisions (e.g., >80% = auto-route, 50-80% = confirm, <50% = clarify).",
+    "completed": false,
+    "order_index": 0
+  }
+]

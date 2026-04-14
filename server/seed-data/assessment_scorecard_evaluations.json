@@ -1,0 +1,74 @@
+[
+  {
+    "id": "9a3baa63-d5be-4e21-8011-d41871e63326",
+    "assessment_id": "29c529ce-172a-4630-8182-dc6100bf21ca",
+    "agent_name": "",
+    "scorecard_id": 1,
+    "criterion_index": 0,
+    "evaluation": "yes",
+    "note": "Looks good"
+  },
+  {
+    "id": "996c047a-da01-47ee-a07c-ce70c755c195",
+    "assessment_id": "8976d344-ecbf-4046-8d1b-2f330176b76d",
+    "agent_name": "",
+    "scorecard_id": 2,
+    "criterion_index": 12,
+    "evaluation": "no",
+    "note": ""
+  },
+  {
+    "id": "0ec24df3-bfda-4805-9f4c-0b656f23956a",
+    "assessment_id": "8976d344-ecbf-4046-8d1b-2f330176b76d",
+    "agent_name": "",
+    "scorecard_id": 2,
+    "criterion_index": 14,
+    "evaluation": "partial",
+    "note": ""
+  },
+  {
+    "id": "7d7b7fff-434f-45ee-b4df-9e4b27e54531",
+    "assessment_id": "8976d344-ecbf-4046-8d1b-2f330176b76d",
+    "agent_name": "",
+    "scorecard_id": 2,
+    "criterion_index": 15,
+    "evaluation": "yes",
+    "note": ""
+  },
+  {
+    "id": "5c5636af-51cc-4705-b2fc-853fa4803afb",
+    "assessment_id": "8976d344-ecbf-4046-8d1b-2f330176b76d",
+    "agent_name": "",
+    "scorecard_id": 2,
+    "criterion_index": 16,
+    "evaluation": "yes",
+    "note": ""
+  },
+  {
+    "id": "76079621-102f-4f56-900c-e484c78a2713",
+    "assessment_id": "8976d344-ecbf-4046-8d1b-2f330176b76d",
+    "agent_name": "",
+    "scorecard_id": 2,
+    "criterion_index": 17,
+    "evaluation": "partial",
+    "note": ""
+  },
+  {
+    "id": "4ad01de0-7d41-4798-a3de-6699ea2c34c4",
+    "assessment_id": "9db73653-d3be-4317-ad17-ceff26f3e73c",
+    "agent_name": "Holiday Agent",
+    "scorecard_id": 6,
+    "criterion_index": 0,
+    "evaluation": "not_reviewed",
+    "note": ""
+  },
+  {
+    "id": "b386d8f8-7457-42f8-8e7b-f650cde14983",
+    "assessment_id": "9db73653-d3be-4317-ad17-ceff26f3e73c",
+    "agent_name": "Holiday Agent",
+    "scorecard_id": 2,
+    "criterion_index": 1,
+    "evaluation": "not_reviewed",
+    "note": ""
+  }
+]
